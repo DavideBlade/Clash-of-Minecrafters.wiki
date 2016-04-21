@@ -1,1 +1,1 @@
-WorldEdit: http://dev.bukkit.org/bukkit-plugins/worldedit/
+WorldEdit: http://dev.bukkit.org/bukkit-plugins/worldedit/files/61-world-edit-6-1-up-to-mc-1-8-8/
