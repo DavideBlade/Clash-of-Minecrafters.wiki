@@ -1,1 +1,9 @@
 Welcome to the Clash of Minecrafters wiki!
+
+The plugin reproduces, in the world of minecraft, the fantastic application called Clash of Clans.
+
+If you are unfamiliar with this application: the game is composed of a village which it in the future can be improved. You can also join a clan and, during the war, you can attack other villages and get huge resources.
+
+But that's not it.
+
+You can also get the resources by buying extractors that can later be upgraded. With this resources (gems, gold and elixir) you can buy fantastic items in the shop.
