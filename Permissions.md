@@ -11,6 +11,7 @@
   - com.add.other - Give access to players to add gold, elixir or gems to other players.
   - com.take - Give access to players to remove gold, elixir or gems.
   - com.take.other - Give access to players to remove gold, elixir or gems to other players.
+  - com.upgrade - Give access to players to open gui with the upgrades.
   - com.island.build - Give access to players to build on island world.
   - com.island.drop - Give access to players to drop item in all islands.
   - com.island.pickup - Give access to players to pick up item in all islands.
