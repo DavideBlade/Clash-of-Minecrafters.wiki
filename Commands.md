@@ -7,3 +7,4 @@
 * /shop - Open the shop.
 * /balance - Get your balance.
 * /open <shop name> [player name] - Open a specified shop.
+* /upgrade - Open gui with the upgrades.
