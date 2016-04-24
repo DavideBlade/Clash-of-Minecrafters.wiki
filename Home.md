@@ -1,3 +1,5 @@
+![Banner](http://i.imgur.com/3rl8zw9.png)
+
 Welcome to the Clash of Minecrafters wiki!
 
 The plugin reproduces, in the world of minecraft, the fantastic application called Clash of Clans.
