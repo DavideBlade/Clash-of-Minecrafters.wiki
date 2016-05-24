@@ -1,7 +1,7 @@
 * /com - Plugin information.
 * /com help - List of the commands.
 * /clan join <clan name> - Join in the specified clan.
-* /clan spawn - Go to clan spawn.
+* /clan create <clan name> - Create the specified clan.
 * /clan leave - Leave your clan.
 * /island - Create and go to island.
 * /island setspawn - Set spawn of your island.
