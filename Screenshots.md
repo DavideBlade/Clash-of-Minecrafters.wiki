@@ -1,5 +1,3 @@
-###Clan spawn
-![Clan spawn](http://i.imgur.com/RkM4Oj3.png)
 ###Commands
 ![Commands page 1](http://i.imgur.com/MdW8e8i.png)
 ![Commands page 2](http://i.imgur.com/RkfoEzJ.png)
