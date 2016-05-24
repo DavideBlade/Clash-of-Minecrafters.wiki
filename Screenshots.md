@@ -1,5 +1,5 @@
 ###Commands
-![Commands page 1](http://i.imgur.com/MdW8e8i.png)
+![Commands page 1](http://i.imgur.com/hJNYiXq.png)
 ![Commands page 2](http://i.imgur.com/RkfoEzJ.png)
 ###Upgrade menu
 ![Upgrade menu](http://i.imgur.com/UMpHWAk.jpg)
