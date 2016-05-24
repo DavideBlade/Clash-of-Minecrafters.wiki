@@ -12,8 +12,8 @@
     - com.commands.clan.* - Give access to all /clan commands.
       - com.command.clan.join:
         description: Give access to use /clan join command.
-      - com.command.clan.spawn:
-        description: Give access to use /clan spawn command.
+      - com.command.clan.create:
+        description: Give access to use /clan create command.
       - com.command.clan.leave:
         description: Give access to use /clan leave command.
     - com.commands.island.* - Give access to all /island commands.
