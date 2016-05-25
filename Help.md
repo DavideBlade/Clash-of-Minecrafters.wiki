@@ -22,6 +22,9 @@ doMobSpawning | false
 keepInventory | false
 mobGriefing | false
 showDeathMessages | false
+PvP | Disabled
+Difficulty | Easy
+AutoSave | true
 
 * It is created and loaded automatically without the need of worlds managers.
 * It is an empty world.
