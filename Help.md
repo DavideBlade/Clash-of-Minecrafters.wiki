@@ -30,11 +30,11 @@ AutoSave | true
 * It is an empty world.
 * The folder name is "Islands".
 
-######Where the islands are created?
+######Where it creates the islands?
 They are created in the world of islands (already created and managed by the plugin). The islands are placed all over the world starting to 30,000,000 to -30,000,000.
 
 ***
 
-#Data help
+#Player data help
 ######How saves the information on the players?
 Every premium player have an UUID that can recognize him even if it changes names. Each player who will join in the server will have its own personal file which will have the name of his UUID. All players file can be found in the "Players" folder.
