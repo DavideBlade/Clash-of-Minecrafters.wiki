@@ -1,14 +1,14 @@
-- com.* - Gives access to all permissions of Clash of Minecrafters.
-  - com.island.* - Give access to build, drop, pickup and interact with items in all islands.
+- com.* - Give access to all Clash of Minecrafters' permissions.
+  - com.island.* - Give access to build, drop, pick-up and interact with items in all islands.
     - com.island.build:
-      description: Give access to players to build on island world.
+      description: Give access to build on island's world.
     - com.island.drop:
-      description: Give access to players to drop item in all islands.
+      description: Give access to drop items on island's world.
     - com.island.pickup:
-      description: Give access to players to pick up item in all islands.
+      description: Give access to pick-up items on island's world.
     - com.island.interact:
-      description: Give access to players to interact with item and entity in all islands.
-  - com.commands.* - Give access to all Clash of Minecrafters commands.
+      description: Give access to interact with items and entities on island's world.
+  - com.commands.* - Give access to all Clash of Minecrafters' commands.
     - com.commands.clan.* - Give access to all /clan commands.
       - com.command.clan.join:
         description: Give access to use /clan join command.
@@ -20,24 +20,25 @@
       - com.command.island:
         description: Give access to use /island command.
       - com.command.island.setspawn:
-        description: Give access to set spawn of island.
+        description: Give access to use /island setspawn command.
+    - com.commands.war.* - Give access to all /war commands.
+      - com.command.war.state:
+        description: Give access to use /war state command.
+    - com.command.open.other - Give access to use /open command also for others player.
+      - com.command.open:
+        description: Give access to use /open command.
+    - com.command.add.other - Give access to use /add command also for others player.
+      - com.command.add:
+        description: Give access to use /add command.
+    - com.command.take.other:
+      description: Give access to use /take command also for others player.
+      - com.command.take:
+        description: Give access to use /take command.
     - com.command.raid:
       description: Give access to use /raid command.
     - com.command.shop:
       description: Give access to use /shop command.
     - com.command.balance:
       description: Give access to use /balance command.
-    - com.command.open:
-      description: Give access to use /open command.
-    - com.command.open.other:
-      description: Give access to use /open command also for others player.
-    - com.command.add:
-      description: Give access to use /add command.
-    - com.command.add.other:
-      description: Give access to use /add command also for others player.
-    - com.command.take:
-      description: Give access to use /take command.
-    - com.command.take.other:
-      description: Give access to use /take command also for others player.
     - com.command.upgrade:
       description: Give access to use /upgrade command.
