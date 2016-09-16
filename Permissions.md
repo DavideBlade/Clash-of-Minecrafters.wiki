@@ -1,44 +1,26 @@
-- com.* - Give access to all Clash of Minecrafters' permissions.
-  - com.island.* - Give access to build, drop, pick-up and interact with items in all islands.
-    - com.island.build:
-      description: Give access to build on island's world.
-    - com.island.drop:
-      description: Give access to drop items on island's world.
-    - com.island.pickup:
-      description: Give access to pick-up items on island's world.
-    - com.island.interact:
-      description: Give access to interact with items and entities on island's world.
-  - com.commands.* - Give access to all Clash of Minecrafters' commands.
-    - com.commands.clan.* - Give access to all /clan commands.
-      - com.command.clan.join:
-        description: Give access to use /clan join command.
-      - com.command.clan.create:
-        description: Give access to use /clan create command.
-      - com.command.clan.leave:
-        description: Give access to use /clan leave command.
-    - com.commands.island.* - Give access to all /island commands.
-      - com.command.island:
-        description: Give access to use /island command.
-      - com.command.island.setspawn:
-        description: Give access to use /island setspawn command.
-    - com.commands.war.* - Give access to all /war commands.
-      - com.command.war.state:
-        description: Give access to use /war state command.
-    - com.command.open.other - Give access to use /open command also for others player.
-      - com.command.open:
-        description: Give access to use /open command.
-    - com.command.add.other - Give access to use /add command also for others player.
-      - com.command.add:
-        description: Give access to use /add command.
-    - com.command.take.other:
-      description: Give access to use /take command also for others player.
-      - com.command.take:
-        description: Give access to use /take command.
-    - com.command.raid:
-      description: Give access to use /raid command.
-    - com.command.shop:
-      description: Give access to use /shop command.
-    - com.command.balance:
-      description: Give access to use /balance command.
-    - com.command.upgrade:
-      description: Give access to use /upgrade command.
+- **com.*** - Give access to all Clash of Minecrafters' permissions.
+  - **com.island.*** - Give access to build, drop, pick-up and interact with items in all islands.
+    - **com.island.build**: give access to build on island's world.
+    - **com.island.drop**: give access to drop items on island's world.
+    - **com.island.pickup**: give access to pick-up items on island's world.
+    - **com.island.interact**: give access to interact with items and entities on island's world.
+  - **com.commands.*** - Give access to all Clash of Minecrafters' commands.
+    - **com.commands.clan.*** - Give access to all _/clan_ commands.
+      - **com.command.clan.join**: give access to use _/clan join_ command.
+      - **com.command.clan.create**: give access to use _/clan create_ command.
+      - **com.command.clan.leave**: give access to use _/clan leave_ command.
+    - **com.commands.island.*** - Give access to all _/island_ commands.
+      - **com.command.island**: give access to use _/island_ command.
+      - **com.command.island.setspawn**: give access to use _/island setspawn_ command.
+    - **com.commands.war.*** - Give access to all _/war_ commands.
+      - **com.command.war.state**: give access to use _/war state_ command.
+    - **com.command.open.other** - Give access to use _/open_ command also for others player.
+      - **com.command.open**: give access to use _/open_ command.
+    - **com.command.add.other** - Give access to use _/add_ command also for others player.
+      - **com.command.add**: give access to use _/add_ command.
+    - **com.command.take.other** - Give access to use _/take_ command also for others player.
+      - **com.command.take**: give access to use _/take_ command.
+    - **com.command.raid**: give access to use _/raid_ command.
+    - **com.command.shop**: give access to use _/shop_ command.
+    - **com.command.balance**: give access to use _/balance_ command.
+    - **com.command.upgrade**: give access to use _/upgrade_ command.
