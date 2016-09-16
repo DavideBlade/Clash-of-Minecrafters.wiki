@@ -6,7 +6,7 @@
 * /island - Create and go to island.
 * /island setspawn - Set spawn of your island.
 * /add <amount> <currency> [player name] - Add gems, gold or elixir to player.
-* /take <amount> <currency> [player name] - Remove gems, gold or elixir to player.
+* /take <amount> <currency> [player name] - Remove gems, gold or elixir from player.
 * /raid - Search an island of enemies to attack.
 * /shop - Open the shop.
 * /balance - Get your balance.
