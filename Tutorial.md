@@ -4,20 +4,21 @@ The clans have different levels for which is required always more experience. A 
 
 ***
 
-##Islands and building
-The players can create an **island** (_/island_) where they can build as they want (like on SkyBlock server). In this island will spawn a guardian (when island became under attack) which will defend the island from enemy incursions. In their island it is also possible to construct a gold **extractor**, one of the elixir and a **tower of the archers** by buying it with gold, elixir or gems in the shop (_/upgrade_).
+##Islands and buildings
+The players can create an **island** (_/island_) where they can build whatever they want (like on SkyBlock server). In this island will spawn a guardian (when island became under attack) and an archer (if player have bought the archer tower) which will defend the island from enemy incursions. In their island it is also possible to construct a gold **extractor**, one of the elixir and a **tower of the archers** by buying them with gold, elixir or gems in the shop (_/upgrade_).
 
 ***
 
 ##Shop
-The players can also buy items in the **shop** (/shop) using the gems, gold or elixir.
+The players can also buy items or other stuff in the **shop** (configurable in the config and usable with the command _/shop_) using gems, gold or elixir.
 
 ***
 
 ##Gems, gold and elixir
-At first, the players haven't money so you can create a sell shop where you give **gems**, **gold** or **elixir** in exchange of items. The players can also get gold or elixir by making raids or by purchasing the extractors.
+At first, the players haven't money so you can create a sell shop (in config.yml) where you give **gems**, **gold** or **elixir** in exchange of items. The players can also get gold or elixir by doing raids or by purchasing the extractors.
+The gems, gold and elixir can be also used in a shop (editable in config) where players will get various stuff.
 
 ***
 
-##War
-Every hour start a clan **war** that last one hour. In this time period the players can make **raids** (_/raid_) into enemy islands. If the raid is won (by killing the island guardian with 20 hearts) they get a reward and EXP for their clan. If it is lost they will have to shell out some money!
+##War and raids
+Every hour start a clan **war** which lasts an hour (for check the war's status use the command _/war state_). In this time period the players can do **raids** (_/raid_) into enemy islands. If the raid is won (by killing the island's guardian with 20 hearts), the raider get a reward and EXP for their clan. If it's lost, the raider will have to shell out some money!
