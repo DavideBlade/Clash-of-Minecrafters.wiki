@@ -1,6 +1,7 @@
 ###Commands
-![Commands page 1](http://i.imgur.com/bnHCYPT.png)
-![Commands page 2](http://i.imgur.com/RkfoEzJ.png)
+![Commands page 1](http://i.imgur.com/OeO04QZ.png)
+![Commands page 2](http://i.imgur.com/g43xeB0.png)
+![Commands page 3](http://i.imgur.com/lNOts8c.png)
 ###Upgrade menu
 ![Upgrade menu](http://i.imgur.com/UMpHWAk.jpg)
 ###Island spawn
