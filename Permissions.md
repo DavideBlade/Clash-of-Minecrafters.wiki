@@ -14,11 +14,11 @@
       - **com.command.island.setspawn**: give access to use _/island setspawn_ command.
     - **com.commands.war.*** - Give access to all _/war_ commands.
       - **com.command.war.state**: give access to use _/war state_ command.
-    - **com.command.open.other** - Give access to use _/open_ command also for others player.
+    - **com.command.open.other** - Give access to use _/open_ command also for other players.
       - **com.command.open**: give access to use _/open_ command.
-    - **com.command.add.other** - Give access to use _/add_ command also for others player.
+    - **com.command.add.other** - Give access to use _/add_ command also for other players.
       - **com.command.add**: give access to use _/add_ command.
-    - **com.command.take.other** - Give access to use _/take_ command also for others player.
+    - **com.command.take.other** - Give access to use _/take_ command also for other players.
       - **com.command.take**: give access to use _/take_ command.
     - **com.command.raid**: give access to use _/raid_ command.
     - **com.command.shop**: give access to use _/shop_ command.
