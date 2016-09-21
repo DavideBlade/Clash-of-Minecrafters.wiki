@@ -21,4 +21,9 @@ The gems, gold and elixir can be also used in a shop (editable in config) where 
 ***
 
 ##War and raids
-Every hour start a clan **war** which lasts an hour (for check the war's status use the command _/war state_). In this time period the players can do **raids** (_/raid_) into enemy islands. If the raid is won (by killing the island's guardian with 20 hearts), the raider get a reward and EXP for their clan. If it's lost, the raider will have to shell out some money!
+Every hour start a clan **war** which lasts an hour (for check the war's status use the command _/war state_). In this time period the players can do **raids** (_/raid_) into enemy islands. If the raid is won (by killing the island's guardian with 20 hearts), the raider get a reward (in gold, elixir or gems), EXP for own clan and some trophies. If it's lost, the raider will lose the trophies and resources.
+
+***
+
+##Trophies
+Each player has own **trophies** that can be won or lost during the raids. To check how many trophies has a player just use the command _/trophies_.
