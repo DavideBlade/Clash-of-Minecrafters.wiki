@@ -24,3 +24,4 @@
     - **com.command.shop**: give access to use _/shop_ command.
     - **com.command.balance**: give access to use _/balance_ command.
     - **com.command.upgrade**: give access to use _/upgrade_ command.
+    - **com.command.trophies**: give access to use /trophies command.
