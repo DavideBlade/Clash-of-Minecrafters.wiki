@@ -13,3 +13,4 @@
 * /open <shop name> [player name] - Open specified shop.
 * /upgrade - Open the menu with buildings' upgrades.
 * /war state - Check the state of clan war.
+* /trophies - Check how many trophies you have.
