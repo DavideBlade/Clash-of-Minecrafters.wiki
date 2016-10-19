@@ -9,7 +9,7 @@ Create a building and get the coordinates of the two opposite corners within whi
 <br>
 Create schematic of a building and be sure to set the _spawn_ (the spawn is the place where you are at the time of save/export of the schematic. Whether using **MCEdit** or **WorldEdit**) on the place where the building is located on top of you and revolt north-east compared to you. Then replace schematic file (**Island.schematic**) into schematics folder (**/plugins/CoM/Schematics**) with the new schematic saved/exported and restart your server.
 
-######How i can edit ArcherTower's schematic?
+######How i can edit archers tower's schematic?
 - **Clash of Minecrafters' method**:
 <br>
 Create a building and get the coordinates of the two opposite corners within which is located the construction. Type the [command to save schematic](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Commands) replacing variables (x1, y1, z1, x2, y2, z2) with the coordinates taken previously. Go to schematics folder (**/plugins/CoM/Schematics**) and you will find your new "schem" file.
@@ -18,7 +18,8 @@ Create a building and get the coordinates of the two opposite corners within whi
 - **WorldEdit** or **MCEdit**:
 <br>
 Create schematic of a building and be sure to set the spawn (the spawn is the place where you are at the time of save/export of the schematic. Whether using **MCEdit** or **WorldEdit**) in the middle of the construction. Then replace schematic file (**ArcherTower.schematic**) into schematics folder (**/plugins/CoM/Schematics**) with the new schematic saved/exported and restart your server.
-######How i can edit Extractors' schematic?
+
+######How i can edit extractors' schematic?
 - **Clash of Minecrafters' method**:
 <br>
 Create a building and get the coordinates of the two opposite corners within which is located the construction. Type the [command to save schematic](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Commands) replacing variables (x1, y1, z1, x2, y2, z2) with the coordinates taken previously. Go to schematics folder (**/plugins/CoM/Schematics**) and you will find your new "schem" file.
