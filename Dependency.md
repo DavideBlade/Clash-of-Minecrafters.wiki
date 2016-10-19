@@ -1,1 +1,0 @@
-- WorldEdit: http://dev.bukkit.org/bukkit-plugins/worldedit/
