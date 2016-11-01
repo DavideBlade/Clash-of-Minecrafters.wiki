@@ -1,4 +1,4 @@
-##Clan
+##Clans
 When a player enter in the server can choose a **clan** created by other players (_/clan join_) or create one (_/clan create_).
 The clans have different levels for which is required always more experience. A clan can get experience only through the raids of its members.
 
@@ -20,7 +20,7 @@ The gems, gold and elixir can be also used in a shop (editable in config) where 
 
 ***
 
-##War and raids
+##Wars and raids
 Every hour start a clan **war** which lasts an hour (for check the war's status use the command _/war state_). In this time period the players can do **raids** (_/raid_) into enemy islands. If the raid is won (by killing the island's guardian with 20 hearts), the raider get a reward (in gold, elixir or gems), EXP for own clan and some trophies. If it's lost, the raider will lose the trophies and resources.
 
 ***
