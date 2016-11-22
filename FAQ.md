@@ -7,7 +7,7 @@ Create a building and get the coordinates of the two opposite corners within whi
 <br><br>
 - **WorldEdit** or **MCEdit**:
 <br>
-Create schematic of a building and be sure to set the _spawn_ (the spawn is the place where you are at the time of save/export of the schematic. Whether using **MCEdit** or **WorldEdit**) on the place where the building is located on top of you and revolt north-east compared to you. Then replace schematic file (**Island.schematic**) into schematics folder (**/plugins/CoM/Schematics**) with the new schematic saved/exported and restart your server.
+Create schematic of a building and be sure to set the _spawn_ (the spawn is the place where you are at the time of save/export of the schematic) on the place where the building is located on top of you and revolt north-east compared to you. Then replace schematic file (**Island.schematic**) into schematics folder (**/plugins/CoM/Schematics**) with the new schematic saved/exported and restart your server.
 
 ######How i can edit archer tower's schematic?
 - **Clash of Minecrafters' method**:
@@ -17,7 +17,7 @@ Create a building and get the coordinates of the two opposite corners within whi
 <br><br>
 - **WorldEdit** or **MCEdit**:
 <br>
-Create schematic of a building and be sure to set the spawn (the spawn is the place where you are at the time of save/export of the schematic. Whether using **MCEdit** or **WorldEdit**) in the middle of the construction. Then replace schematic file (**ArcherTower.schematic**) into schematics folder (**/plugins/CoM/Schematics**) with the new schematic saved/exported and restart your server.
+Create schematic of a building and be sure to set the spawn (the spawn is the place where you are at the time of save/export of the schematic) in the middle of the construction. Then replace schematic file (**ArcherTower.schematic**) into schematics folder (**/plugins/CoM/Schematics**) with the new schematic saved/exported and restart your server.
 
 ######How i can edit extractors' schematic?
 - **Clash of Minecrafters' method**:
