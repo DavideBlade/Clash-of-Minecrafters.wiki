@@ -6,7 +6,7 @@
 ![Upgrade menu](http://i.imgur.com/UMpHWAk.jpg)
 ###Island spawn
 ![Island spawn](http://i.imgur.com/QxRf4IE.png)
-###Archer tower
+###Archer's tower
 ![Archer's tower](http://i.imgur.com/1yRHckI.png)
 ###Economies
 ![Economies](http://i.imgur.com/G2gtnhQ.png)
