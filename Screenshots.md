@@ -4,8 +4,8 @@
 ![Commands page 3](http://i.imgur.com/Fg6IxEL.png)
 ###Upgrade menu
 ![Upgrade menu](http://i.imgur.com/UMpHWAk.jpg)
-###Island spawn
-![Island spawn](http://i.imgur.com/QxRf4IE.png)
+###Town hall
+![Town hall](http://i.imgur.com/QxRf4IE.png)
 ###Archer's tower
 ![Archer's tower](http://i.imgur.com/1yRHckI.png)
 ###Economies
