@@ -1,7 +1,7 @@
 ###Commands
 ![Commands page 1](http://i.imgur.com/OeO04QZ.png)
 ![Commands page 2](http://i.imgur.com/g43xeB0.png)
-![Commands page 3](http://i.imgur.com/lNOts8c.png)
+![Commands page 3](http://i.imgur.com/Fg6IxEL.png)
 ###Upgrade menu
 ![Upgrade menu](http://i.imgur.com/UMpHWAk.jpg)
 ###Island spawn
@@ -10,3 +10,5 @@
 ![Archer tower](http://i.imgur.com/1yRHckI.png)
 ###Economies
 ![Economies](http://i.imgur.com/G2gtnhQ.png)
+###Trophies
+![Trophies](http://i.imgur.com/mKXRXnm.png)
