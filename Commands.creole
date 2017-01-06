@@ -14,5 +14,5 @@
 * /upgrade - Open the menu with buildings' upgrades.
 * /war state - Check the state of clan war.
 * /trophies - Check how many trophies you have.
-* /schem save <x1> <y1> <z1> <x2> <y2> <z2> <schematic name>.
-* /schem list.
+* /schem save <x1> <y1> <z1> <x2> <y2> <z2> <schematic name> - Save a schematic between specified blocks.
+* /schem list - List all available schematics.
