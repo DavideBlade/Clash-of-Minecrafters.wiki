@@ -12,3 +12,5 @@
 ![Economies](http://i.imgur.com/G2gtnhQ.png)
 ###Trophies
 ![Trophies](http://i.imgur.com/mKXRXnm.png)
+###Scoreboard
+![Scoreboard](http://i.imgur.com/5bll57C.png)
