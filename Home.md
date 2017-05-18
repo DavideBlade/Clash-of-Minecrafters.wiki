@@ -1,10 +1,10 @@
-![Banner](http://i.imgur.com/3rl8zw9.png)
+![Banner](https://i.imgur.com/lATAaLy.png)
 
 Welcome to the Clash of Minecrafters wiki!
 
-The plugin reproduces, in the world of minecraft, the fantastic application called Clash of Clans.
+The plugin reproduces, in the world of Minecraft, the fantastic application called Clash of Clans.
 
-If you are unfamiliar with this application: the game is composed of a village which it in the future can be improved. You can also join a clan and, during the war, you can attack other villages, earn huge resources and a get trophies.
+If you are unfamiliar with this application: the game is composed of a village which it in the future can be improved. You can also join a clan and, during the war, you can attack the other villages getting trophies and huge resources.
 
 But that's not it.
 
