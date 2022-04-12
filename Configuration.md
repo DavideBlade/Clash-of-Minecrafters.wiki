@@ -1,6 +1,20 @@
 # Menus
 Menus can be used as general menus, e.g. server navigation menus (items that teleport to the island, spawn...) or as shops for items.
-<br>You can build the item you prefer with the wide range of options available, explained below.
+### Settings:
+* **Row**: number of menu lines, between 1 and 6 inclusive
+* **Title**: title of the menu (use '&' for colors)
+
+Example of inventory with 3 `rows` and `title` "Inventory":
+<br>
+![Inventory example](https://i.imgur.com/fgbiBtO.png)
+
+
+***
+
+<br>
+
+# Item customization
+You can build the item you prefer with the wide range of options available, explained below.
 
 ## Durability
 Damageable items, such as tools, have a durability that decreases as you use them. For example, if you dig with a pickaxe, it will wear out and its 'life' will be reduced.
