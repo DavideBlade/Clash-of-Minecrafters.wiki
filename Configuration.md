@@ -1,6 +1,6 @@
 # Menus
 Menus can be used as general menus, e.g. server navigation menus (items that teleport to the island, spawn...) or as shops for items.
-### Settings:
+### Settings
 * **Row**: number of menu lines, between 1 and 6 inclusive
 * **Title**: title of the menu (use '&' for colors)
 
@@ -33,3 +33,9 @@ In brief:
 1. If the skins are already in the cache, go to step 3, otherwise the server downloads them by reaching the Mojang server (status: https://twitter.com/mojangstatus)
 1. The menu is shown to the player
 1. The client renders the skins: if it already has them in the cache, it shows them immediately, otherwise it downloads them and displays them.
+
+## Slot
+Number of the slot in which the created item is to be placed.<br>
+Naturally, the slot cannot exceed the size of the menu. So, for example, if you have an inventory of 1 line you cannot use a slot number greater than 8.
+<br><br>
+![Slot numbering](https://i.imgur.com/VSnqa1h.png)
