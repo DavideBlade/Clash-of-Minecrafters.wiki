@@ -1,11 +1,10 @@
 # Configuration
-The configuration is located in `/plugins/CoM/config.yml`. In this page are listed the sections of the configuration, with the information about each option.
-<br>
+The configuration is located in `/plugins/CoM/config.yml`. In this page are listed the sections of the configuration, with the information about each option. <br>
 If you want to see the full default configuration, click the spoiler below.
 <details>
   <summary>Default config.yml</summary>
    
-  ```yaml
+`yaml
 ############################################################
 # +------------------------------------------------------+ #
 # |                   GLOBAL SETTINGS                    | #
@@ -277,9 +276,40 @@ Clans:
     Exp required: 4800
   5:
     Exp required: 9999
-  ```
-  
+`  
 </details>
+
+***
+
+# Global settings
+**Locale** &rarr; Language used for messages. Only the `locale` listed in the table above are accepted.
+Locale | Language
+------------ | -------------
+en | English
+it | Italian
+
+Depending on the language chosen, a file containing the translated messages will automatically be created. Changing locale does not cause the loss of any edited translation as each language has a separate file. <br>
+Example: you start the server with the English language and then change the message file. If you switch to the Italian language, the English message file (`messages_en.yml`) will remain untouched and the file `messages_it.yml` containing the already translated messages will be created. <br><br>
+
+**Max expansions** &rarr; Number of expansions (in all directions) for villages. <br>
+Each player owns a village, represented by an island (created with the command /island). Within the limits of the island the player can build whatever he wants and place buildings (extractors, defence towers...). <br>
+These limits are determined by the size of the island (how big the schematic is) and the number of expansions (16 blocks long). <br>
+If, for example, the island is 10x10 and the number of expansions is 10 (north, south, east and west), the player can build on a total area of 108900 blocks (square of side 10+((16*10)*2) blocks). <br>
+_Note_: maximum expansions are 120.
+
+**Default spawn** &rarr; Set the default spawn for all players. Format: <worlds name>, <x>, <y>, <z>. <br>
+**Raid rewards** &rarr; Set the reward for killing the guardian of an island during a raid. Currency can be gems, gold or elixir. <br>
+**Raid failure** &rarr; Sets the digit which will be removed in case in which the player dies or quit during the raid. Currency can be gems, gold or elixir. <br>
+**Island schematic** &rarr; Islands' schematic should use WorldEdit? <br>
+**Elixir extractor schematic** &rarr; Elixir extractor's schematic should use WorldEdit? <br>
+**Gold extractor schematic** &rarr; Gold extractor's schematic should use WorldEdit. <br>
+**Archer schematic** &rarr; Archers tower's schematic should use WorldEdit? <br>
+**Max players per clan** &rarr; How many players can stay in a clan? <br>
+**Exp for raid** &rarr; How many exp must receive the attacker's clan if raid has been successful? <br>
+**MySQL** &rarr; MySQL data. <br>
+**Check for update** &rarr; Set to false if plugin doesn't check for new updates. <br>
+**Starting balance** &rarr; Starting balance for new player. Set to 0 to not give that currency. <br>
+**Max player cache** &rarr; Number of players that should be in the cache. The players that are expected to perform the most operations (e.g. the most active players on the server) will be cached. The larger this number is, The larger this number is, the higher memory consumption will be as well as the faster the response speed of operations (e.g. searching for player data). <br>
 
 ***
 
