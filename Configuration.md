@@ -1,3 +1,288 @@
+# Configuration
+The configuration is located in `/plugins/CoM/config.yml`. In this page are listed the sections of the configuration, with the information about each option.
+<br>
+If you want to see the full default configuration, click the spoiler below.
+<details>
+  <summary>Default config.yml</summary>
+   
+  ```yaml
+############################################################
+# +------------------------------------------------------+ #
+# |                   GLOBAL SETTINGS                    | #
+# +------------------------------------------------------+ #
+############################################################
+# Clash of Minecrafters' configuration file
+# Spigot page: https://www.spigotmc.org/resources/clash-of-minecrafters.31180/
+# For more informations and complete tutorial please visit: https://github.com/DavideBlade/Clash-of-Minecrafters/wiki
+
+# Language of messages. At the moment there is only "it" and "en". No other values are accepted.
+Locale: en
+# Set the number of max expansions (in all directions) for island. Each expansion is large 16x16 blocks (a chunk). Note: maximum expansions are 120.
+Max expansions: 8
+# Set the default spawn for all players. Format: <worlds name>, <x>, <y>, <z>.
+Default spawn: world, 0.5, 72, 0.5
+# Set the reward for killing the guardian of an island during a raid. Currency can be gems, gold or elixir.
+Raid rewards:
+  Amount: 10
+  Currency: gems
+  Trophies won: 25
+# Sets the digit which will be removed in case in which the player dies or quit during the raid. Currency can be gems, gold or elixir.
+Raid failure:
+  Amount: 5
+  Currency: gems
+  Trophies lost: 15
+# Islands' schematic should use WorldEdit?
+Island schematic: false
+# Elixir extractor's schematic should use WorldEdit?
+Elixir extractor schematic: false
+# Gold extractor's schematic should use WorldEdit?
+Gold extractor schematic: false
+# Archers tower's schematic should use WorldEdit?
+Archer schematic: false
+# How many players can stay in a clan? Note: a big number can cause lag.
+Max players per clan: 15
+# How many exp must receive the attacker's clan if raid has been successful?
+Exp for raid: 2
+# MySQL part
+MySQL:
+  Enabled: false
+  Host: localhost
+  Port: 3306
+  Username: user
+  Password: pass
+# Set to false if plugin doesn't check for new updates.
+Check for update: true
+# Set the starting balance for new player. Set to 0 to not give that currency.
+Starting balance:
+  Gold: 45
+  Elixir: 45
+  Gems: 6
+# Set the number of players that should be in the cache.
+# The players that are expected to perform the most operations
+# (e.g. the most active players on the server) will be cached.
+# The larger this number is, The larger this number is, the higher
+# memory consumption will be as well as the faster the response
+# speed of operations (e.g. searching for player data).
+Max player cache: 1500
+############################################################
+# +------------------------------------------------------+ #
+# |                         MENU                         | #
+# +------------------------------------------------------+ #
+############################################################
+# Wiki page: https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration
+# Row - is the number of menu rows - REQUIRED
+# Title - menu title - REQUIRED
+# Item - item material - REQUIRED
+# Name - item's name - OPTIONAL
+# Lore - lore of the item - OPTIONAL
+# Durability - item's durability - OPTIONAL
+# Enchantments - item enchantments - OPTIONAL
+# Color - item color in RGB (applicable only to leather armor) - OPTIONAL
+# Skull - head owner - owner of the head skin to be used (e.g. https://it.namemc.com/profile/DavideBlade.1 - https://mcuuid.net/?q=DavideBlade) - OPTIONAL
+# Banner - color (https://minecraft.fandom.com/wiki/Banner#Metadata) & pattern code (https://minecraft.fandom.com/wiki/Banner/Patterns) - OPTIONAL
+# Attributes - whether the details (e.g. enchantments) of the item are to be displayed - OPTIONAL
+# Slot - is the slot number where item will be placed - REQUIRED
+# Price & currency - is the value the player must have in order to execute the command - OPTIONAL
+# Required item - is the item that the player must have in order to execute the command - OPTIONAL
+# Command - is the command executed by player (player: ) or by console (console: ) when a player clicks on the item. Use ';' to separate more commands - OPTIONAL
+# DETAILS:
+# 1) With "Price" the plugin only checks that the player has enough currency and then executes the commands (no other action is performed)
+# 2) With "Required item" the item is removed and then the commands are executed
+# 3) If the player does not have the item and/or the price, no command/action is executed
+Menus:
+  Main:
+    Settings:
+      Row: 1
+      Title: '&8Shop'
+    Items:
+      Help:
+        Item: leather_helmet
+        Name: '&6List of commands'
+        Enchantments:
+          - unbreaking, 3
+        Color: '255, 0, 0'
+        Slot: 0
+        Command: 'player: com help'
+      Island:
+        Item: bow
+        Name: '&6Go to your island'
+        Lore:
+          - '&cRun the /island command:'
+          - '&cif you do not have the island it will be created'
+          - '&cotherwise you will only be teleported'
+        Durability: 300
+        Slot: 1
+        Command: 'player: island'
+      Balance:
+        Item: player_head
+        Name: '&6Check your balance'
+        Skull: 'DavideBlade'
+        Slot: 2
+        Command: 'player: balance'
+      Trophies:
+          Item: black_banner
+          Name: '&6Check your trophies'
+          Pattern:
+            - 'red, cbo'
+            - 'yellow, cre'
+          Slot: 3
+          Command: 'player: trophies'
+      Food:
+        Item: blaze_rod
+        Name: '&6Open food shop'
+        Lore:
+          - '&cShop where you can buy food with in-game currency'
+        Slot: 7
+        Command: 'player: open Food'
+      Tools:
+        Item: iron_pickaxe
+        Name: '&6Open tools shop'
+        Lore:
+          - '&cShop where you can sell tools with in-game currency'
+        Slot: 8
+        Command: 'player: open Tools'
+  
+  Food:
+    Settings:
+      Row: 1
+      Title: '&8Food shop'
+    Items:
+      Apple:
+        Item: apple
+        Lore:
+          - '&cThis command/action will be executed only'
+          - '&cif you have at least 100 gold'
+          - ''
+          - '&cIt gives you an apple'
+        Slot: 3
+        Price: 100
+        Currency: gold
+        Command: 'console: tell %player You bought an apple!; console: take 100 gold %player; console: give %player apple 1'
+      Cake:
+        Item: cake
+        Lore:
+          - '&cBuy a cake for 50 gems!'
+        Slot: 5
+        Price: 50
+        Currency: gems
+        Command: 'tell %player You bought a cake!; take 50 gems %player; give %player cake 1'
+
+  Tools:
+    Settings:
+      Row: 1
+      Title: '&8Tools shop'
+    Items:
+      Iron:
+        Item: iron_sword
+        Lore:
+          - '&6Sell an iron sword for 15 gems!'
+          - '&6&oThe sword will automatically be removed from your inventory.'
+        Data: 0
+        Slot: 4
+        Required item: iron_sword
+        Command: 'tell %player You sold an iron sword!; add 15 gems %player'
+############################################################
+# +------------------------------------------------------+ #
+# |                     EXTRACTORS                       | #
+# +------------------------------------------------------+ #
+############################################################
+# Configuration covering both elixir and gold extractors.
+# Production - is the production in one hour of an extractor.
+# Price - is the price for buy this extractor.
+# Currency - is the currency of the price. Choose between gems, gold or elixir.
+Extractors:
+  1:
+    Production: 12
+    Price: 10
+    Currency: gems
+  2:
+    Production: 20
+    Price: 30
+    Currency: gems
+  3:
+    Production: 43
+    Price: 80
+    Currency: gems
+  4:
+    Production: 60
+    Price: 150
+    Currency: gems
+  5:
+    Production: 100
+    Price: 235
+    Currency: gems
+  6:
+    Production: 202
+    Price: 650
+    Currency: gems
+  7:
+    Production: 300
+    Price: 1000
+    Currency: gems
+  8:
+    Production: 470
+    Price: 2000
+    Currency: gems
+  9:
+    Production: 750
+    Price: 2650
+    Currency: gems
+  10:
+    Production: 1000
+    Price: 4000
+    Currency: gems
+############################################################
+# +------------------------------------------------------+ #
+# |                     ARCHER TOWERS                    | #
+# +------------------------------------------------------+ #
+############################################################
+# Damage - is the damage (in hearts) of the archer tower.
+# Price - is the price for buy this archer tower.
+# Currency - is the currency of the price. Choose between gems, gold or elixir.
+ArcherTowers:
+  1:
+    Damage: 0.5
+    Price: 20
+    Currency: gems
+  2:
+    Damage: 1.2
+    Price: 100
+    Currency: gems
+  3:
+    Damage: 1.7
+    Price: 230
+    Currency: gems
+  4:
+    Damage: 2.1
+    Price: 300
+    Currency: gems
+  5:
+    Damage: 2.8
+    Price: 510
+    Currency: gems
+############################################################
+# +------------------------------------------------------+ #
+# |                        CLANS                         | #
+# +------------------------------------------------------+ #
+############################################################
+# Exp required - is the experience required for bring up the clan to next level.
+Clans:
+  1:
+    Exp required: 100
+  2:
+    Exp required: 350
+  3:
+    Exp required: 1000
+  4:
+    Exp required: 4800
+  5:
+    Exp required: 9999
+  ```
+  
+</details>
+
+***
+
 # Menus
 Menus can be used as general menus, e.g. server navigation menus (items that teleport to the island, spawn...) or as shops for items.
 ### Settings
@@ -9,20 +294,16 @@ Example of inventory with 3 `rows` and `title` "Inventory":
 ![Inventory example](https://i.imgur.com/fgbiBtO.png)
 
 
-***
-
-<br>
-
-# Item customization
+## Item customization
 You can build the item you prefer with the wide range of options available, explained below.
 
-## Durability
+### Durability
 Damageable items, such as tools, have a durability that decreases as you use them. For example, if you dig with a pickaxe, it will wear out and its 'life' will be reduced.
 <br>You can set the damage they must have received. In the example below, the damage is 1203 (1561-1203=358).
 <br><br>
 ![Sword with 358 of durability](https://i.imgur.com/3DoZlIc.jpeg)
 
-## Head
+### Head
 Skins are downloaded from both the server and the client: when creating menus (when executing the **/open** command) skins are downloaded from the server (in a method that does not freeze/delay the server and generally takes a fraction of a second). Once downloaded, the menu is shown to the player.
 <br>Subsequently, these skins must also be downloaded from the client for rendering. This operation takes a variable amount of time depending on the number of heads in the menu but generally takes less than 1 second and does not cause lag in the client (the player can click on a head even if it has not yet displayed the skin).
 
@@ -34,7 +315,7 @@ In brief:
 1. The menu is shown to the player
 1. The client renders the skins: if it already has them in the cache, it shows them immediately, otherwise it downloads them and displays them.
 
-## Slot
+### Slot
 Number of the slot in which the created item is to be placed.<br>
 Naturally, the slot cannot exceed the size of the menu. So, for example, if you have an inventory of 1 line you cannot use a slot number greater than 8.
 <br><br>
