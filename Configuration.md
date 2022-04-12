@@ -295,9 +295,10 @@ Example: you start the server with the English language and then change the mess
 Each player owns a village, represented by an island (created with the command /island). Within the limits of the island the player can build whatever he wants and place buildings (extractors, defence towers...). <br>
 These limits are determined by the size of the island (how big the schematic is) and the number of expansions (16 blocks long). <br>
 If, for example, the island is 10x10 and the number of expansions is 10 (north, south, east and west), the player can build on a total area of 108900 blocks (square of side 10+((16*10)*2) blocks). <br>
-_Note_: maximum expansions are 120.
+_Note_: maximum expansions are 120. <br>
+![Island expansions diagram](https://i.imgur.com/ypBmXor.png) <br><br>
 
-**Default spawn** &rarr; Set the default spawn for all players. Format: <worlds name>, <x>, <y>, <z>. <br>
+**Default spawn** &rarr; Set the default spawn for all players. Format: `<worlds name>, <x>, <y>, <z>`. <br>
 **Raid rewards** &rarr; Set the reward for killing the guardian of an island during a raid. Currency can be gems, gold or elixir. <br>
 **Raid failure** &rarr; Sets the digit which will be removed in case in which the player dies or quit during the raid. Currency can be gems, gold or elixir. <br>
 **Island schematic** &rarr; Islands' schematic should use WorldEdit? <br>
