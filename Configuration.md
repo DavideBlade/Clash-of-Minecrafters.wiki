@@ -1,4 +1,14 @@
-# Head
+# Menus
+Menus can be used as general menus, e.g. server navigation menus (items that teleport to the island, spawn...) or as shops for items.
+<br>You can build the item you prefer with the wide range of options available, explained below.
+
+## Durability
+Damageable items, such as tools, have a durability that decreases as you use them. For example, if you dig with a pickaxe, it will wear out and its 'life' will be reduced.
+<br>You can set the damage they must have received. In the example below, the damage is 1203 (1561-1203=358).
+<br><br>
+![Sword with 358 of durability](https://i.imgur.com/3DoZlIc.jpeg)
+
+## Head
 Skins are downloaded from both the server and the client: when creating menus (when executing the **/open** command) skins are downloaded from the server (in a method that does not freeze/delay the server and generally takes a fraction of a second). Once downloaded, the menu is shown to the player.
 <br>Subsequently, these skins must also be downloaded from the client for rendering. This operation takes a variable amount of time depending on the number of heads in the menu but generally takes less than 1 second and does not cause lag in the client (the player can click on a head even if it has not yet displayed the skin).
 
