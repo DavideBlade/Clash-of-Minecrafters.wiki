@@ -4,7 +4,7 @@ If you want to see the full default configuration, click the spoiler below.
 <details>
   <summary>Default config.yml</summary>
    
-`yaml
+```yaml
 ############################################################
 # +------------------------------------------------------+ #
 # |                   GLOBAL SETTINGS                    | #
@@ -276,7 +276,7 @@ Clans:
     Exp required: 4800
   5:
     Exp required: 9999
-`  
+```
 </details>
 
 ***
