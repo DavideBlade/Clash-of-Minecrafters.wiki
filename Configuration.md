@@ -298,7 +298,7 @@ If, for example, the island is 10x10 and the number of expansions is 10 (north, 
 _Note_: maximum expansions are 120. <br>
 ![Island expansions diagram](https://i.imgur.com/ypBmXor.png) <br><br>
 
-**Default spawn** &rarr; Set the default spawn for all players. Format: `<worlds name>, <x>, <y>, <z>`. <br>
+**Default spawn** &rarr; Spawn where all players are teleported when they join the server. Format: `<worlds name>, <x>, <y>, <z>`. <br>
 **Raid rewards** &rarr; Set the reward for killing the guardian of an island during a raid. Currency can be gems, gold or elixir. <br>
 **Raid failure** &rarr; Sets the digit which will be removed in case in which the player dies or quit during the raid. Currency can be gems, gold or elixir. <br>
 **Island schematic** &rarr; Islands' schematic should use WorldEdit? <br>
