@@ -299,8 +299,13 @@ _Note_: maximum expansions are 120. <br>
 ![Island expansions diagram](https://i.imgur.com/ypBmXor.png) <br><br>
 
 **Default spawn** &rarr; Spawn where all players are teleported when they join the server. Format: `<worlds name>, <x>, <y>, <z>`. <br>
-**Raid rewards** &rarr; Set the reward for killing the guardian of an island during a raid. Currency can be gems, gold or elixir. <br>
-**Raid failure** &rarr; Sets the digit which will be removed in case in which the player dies or quit during the raid. Currency can be gems, gold or elixir. <br>
+
+**Raid rewards** &rarr; Rewards received by the player who destroys the attacked village. `Currency` can be only gems, gold or elixir. <br>
+Every hour starts a war between clans that lasts 60 minutes. During this time, players with one clan can attack other players' villages (of players not belonging to the same clan) with the command /raid. <br>
+In the villages there will be a guardian who must be killed in order to get the rewards specified here. <br>
+**Raid failure** &rarr; Penalty received by the player who fails to destroy the attacked village. `Currency` can be only gems, gold or elixir. <br>
+As opposed to the previous setting, here we specify what is to be subtracted from the player if he leaves the server or is killed by the attacking island guardian. <br>
+
 **Island schematic** &rarr; Islands' schematic should use WorldEdit? <br>
 **Elixir extractor schematic** &rarr; Elixir extractor's schematic should use WorldEdit? <br>
 **Gold extractor schematic** &rarr; Gold extractor's schematic should use WorldEdit. <br>
