@@ -335,7 +335,8 @@ If this setting is set to false, this check will not be performed. <br><br>
 **Starting balance** &rarr; Balance that a player must have the first time he/she joins the server. <br><br>
 
 
-**Max player cache** &rarr; Number of players that should be in the cache. The players that are expected to perform the most operations (e.g. the most active players on the server) will be cached. The larger this number is, The larger this number is, the higher memory consumption will be as well as the faster the response speed of operations (e.g. searching for player data). <br>
+**Max player cache** &rarr; Number of players that should be in the cache. <br>
+The players that are expected to perform the most operations (e.g. the most active players on the server) will be cached. The larger this number is, the higher memory consumption will be as well as the faster the response speed of operations (e.g. searching for player data). <br>
 
 ***
 
