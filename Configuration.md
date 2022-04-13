@@ -354,6 +354,15 @@ Example of inventory with 3 `rows` and `title` "Inventory":
 ## Item customization
 You can build the item you prefer with the wide range of options available, explained below.
 
+### Item
+The material type of the item. Names of materials in Spigot are different from those in Minecraft vanilla! <br>
+Materials lists for each version:
+* [1.18](https://helpch.at/docs/1.18/org/bukkit/Material.html)
+* [1.17](https://helpch.at/docs/1.17.1/org/bukkit/Material.html)
+* [1.16](https://helpch.at/docs/1.16.5/org/bukkit/Material.html)
+* [1.15](https://helpch.at/docs/1.15.2/org/bukkit/Material.html)
+* [1.14](https://helpch.at/docs/1.14.4/org/bukkit/Material.html)
+
 ### Durability
 Damageable items, such as tools, have a durability that decreases as you use them. For example, if you dig with a pickaxe, it will wear out and its 'life' will be reduced.
 <br>You can set the damage they must have received. In the example below, the damage is 1203 (1561-1203=358).
