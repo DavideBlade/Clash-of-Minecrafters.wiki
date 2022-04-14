@@ -366,6 +366,13 @@ Materials lists for each version:
 ### Name
 The display name is the first line that appears in the tooltip when you hover over the item. You can use [colors](https://static.planetminecraft.com/files/resource_media/screenshot/1411/pic7812.jpg) with the '&' character.
 
+### Lore
+Additional rows appearing below the name in the tooltip. You can use [colors](https://static.planetminecraft.com/files/resource_media/screenshot/1411/pic7812.jpg) with the '&' character.
+
+### Enchantments
+Adds enchantments to the item, mainly used only for the glowing effect. Format: `<enchantment>, <level>`. <br>
+List of enchantments can be found [here](https://minecraft.fandom.com/el/wiki/Enchanting/ID). _Use the value in the_ `name` _column_.
+
 ### Durability
 Damageable items, such as tools, have a durability that decreases as you use them. For example, if you dig with a pickaxe, it will wear out and its 'life' will be reduced.
 <br>You can set the damage they must have received. In the example below, the damage is 1203 (1561-1203=358).
