@@ -43,18 +43,6 @@ The players can also buy items or other stuff in the **shop** (configurable in t
 <br><br>
 ***
 
-# Currencies: gems, gold and elixir
-There are 3 in-game currencies (in addition to trophies):
-- Gold
-- Elixir
-- Gems
-
-At first, the players haven't money so you can create a sell-shop (in config.yml) where you give **gems**, **gold** or **elixir** in exchange of items. The players can also get gold or elixir by doing raids or by purchasing the extractors.
-The gems, gold and elixir can be also used in a shop (editable in config) where players will get various stuff.
-
-<br><br>
-***
-
 # Wars and raids
 Each hour start a clan **war** which lasts an hour (for check the war's status use the command _/war state_). In this time period, the players can do **raids** (_/raid_) into enemy islands. If the raid is won (by killing the island's guardian with 20 hearts), the raider gets a reward (in gold, elixir or gems), EXP for the own clan and some trophies. If it's lost, the raider will lose the trophies and resources.
 
