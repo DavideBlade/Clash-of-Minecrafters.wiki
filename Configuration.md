@@ -383,8 +383,9 @@ Adds enchantments to the item, mainly used only for the glowing effect. Format: 
 List of enchantments can be found [here](https://minecraft.fandom.com/el/wiki/Enchanting/ID). _Use the value in the_ `name` _column_.
 
 ### Color
-You can colour the leather armor as you wish using the RGB model. Format: `<red>, <green>, <blue>` (each value must be between 0 and 255). <br>
-You can use [this](https://coolors.co/color-picker) fantastic tool to create the colour you prefer and retrieve the RGB values.
+You can color the leather armor as you wish using the RGB model. Format: `<red>, <green>, <blue>` (each value must be between 0 and 255). <br>
+You can use [this](https://coolors.co/color-picker) fantastic tool to create the colour you prefer and retrieve the RGB values. <br>
+_Note_: coloring is only applicable to leather armor! No other material will be affected.
 
 ### Head
 Sets the skull owner whose skin is to be displayed (the material must be `player_head`). The owners (with their skins) can be found [here](https://it.namemc.com/). <br>
