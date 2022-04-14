@@ -301,10 +301,10 @@ _Note_: maximum expansions are 120. <br>
 **Default spawn** &rarr; Spawn where all players are teleported when they join the server. Format: `<worlds name>, <x>, <y>, <z>`. <br><br>
 
 
-**Raid rewards** &rarr; Rewards received by the player who destroys the attacked village. `Currency` can be only gems, gold or elixir. <br>
+**Raid rewards** &rarr; Rewards received by the player who destroys the attacked village. The list of currencies can be found [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies). <br>
 Every hour starts a war between clans that lasts 60 minutes. During this time, players with one clan can attack other players' villages (of players not belonging to the same clan) with the command **/raid**. <br>
 In the villages there will be a guardian who must be killed in order to get the rewards specified here. <br>
-**Raid failure** &rarr; Penalty received by the player who fails to destroy the attacked village. `Currency` can be gems, gold or elixir. <br>
+**Raid failure** &rarr; Penalty received by the player who fails to destroy the attacked village. The list of currencies can be found [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies). <br>
 As opposed to the previous setting, here we specify what is to be subtracted from the player if he leaves the server or is killed by the attacking island guardian. <br><br>
 
 
@@ -414,7 +414,7 @@ Naturally, the slot cannot exceed the size of the menu. So, for example, if you 
 ![Slot numbering](https://i.imgur.com/VSnqa1h.png)
 
 ### Required balance
-Balance required to execute commands (see [below](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#command)). Format: `<amount>, <currency>` (`<currency>` can be only gems, gold or elixir). <br>
+Balance required to execute commands (see [below](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#command)). Format: `<amount>, <currency>` ([here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies) the list of currencies). <br>
 On clicking the item, before executing the commands, the plugin checks that the player has the required amount: if the condition is satisfied the commands will be executed, otherwise not. <br>
 _Note_: no amount will be removed; if you want the player to pay a price, add the command **/take** in the command line.
 
