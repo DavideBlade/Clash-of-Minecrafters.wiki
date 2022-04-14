@@ -363,6 +363,9 @@ Materials lists for each version:
 * [1.15](https://helpch.at/docs/1.15.2/org/bukkit/Material.html)
 * [1.14](https://helpch.at/docs/1.14.4/org/bukkit/Material.html)
 
+### Name
+The display name is the first line that appears in the tooltip when you hover over the item. You can use [colors](https://static.planetminecraft.com/files/resource_media/screenshot/1411/pic7812.jpg) with the '&' character.
+
 ### Durability
 Damageable items, such as tools, have a durability that decreases as you use them. For example, if you dig with a pickaxe, it will wear out and its 'life' will be reduced.
 <br>You can set the damage they must have received. In the example below, the damage is 1203 (1561-1203=358).
