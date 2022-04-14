@@ -463,3 +463,10 @@ In this part you can define the statistics of each level of the archer's towers.
 **Damage** &rarr; Damage (in hearts) of the archer's tower. Decimal numbers are allowed. <br>
 **Price** &rarr; Price to buy tower. Integers only (no decimals). <br>
 **Currency** &rarr; Currency of the price ([here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies) the list of currencies).
+
+***
+
+# Clan
+This part is responsible for defining the levels for clans and the exp needed to progress. <br>
+
+**Exp required** &rarr; Exp required to progress to the next level.
