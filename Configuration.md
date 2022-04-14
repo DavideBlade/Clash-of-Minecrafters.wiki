@@ -364,10 +364,13 @@ Materials lists for each version:
 * [1.14](https://helpch.at/docs/1.14.4/org/bukkit/Material.html)
 
 ### Name
-The display name is the first line that appears in the tooltip when you hover over the item. You can use [colors](https://static.planetminecraft.com/files/resource_media/screenshot/1411/pic7812.jpg) with the '&' character.
+The display name is the first line that appears in the tooltip when you hover over the item. You can use [colors](https://static.planetminecraft.com/files/resource_media/screenshot/1411/pic7812.jpg) with the '&' character. <br>
+
+![Display name](https://i.imgur.com/P6h9wp4.png)
 
 ### Lore
-Additional rows appearing below the name in the tooltip. You can use [colors](https://static.planetminecraft.com/files/resource_media/screenshot/1411/pic7812.jpg) with the '&' character.
+Additional rows appearing below the name in the tooltip. You can use [colors](https://static.planetminecraft.com/files/resource_media/screenshot/1411/pic7812.jpg) with the '&' character. <br>
+![Lore](https://i.imgur.com/WYH3WIx.png)
 
 ### Enchantments
 Adds enchantments to the item, mainly used only for the glowing effect. Format: `<enchantment>, <level>`. <br>
