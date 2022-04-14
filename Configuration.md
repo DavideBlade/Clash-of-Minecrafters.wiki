@@ -412,3 +412,34 @@ Number of the slot in which the created item is to be placed. <br>
 Naturally, the slot cannot exceed the size of the menu. So, for example, if you have an inventory of 1 line you cannot use a slot number greater than 8.
 <br><br>
 ![Slot numbering](https://i.imgur.com/VSnqa1h.png)
+
+### Price and currency
+This is the price of the item. On clicking the item, before executing the commands (see [below](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#command)), the plugin checks that the player has the required value: if the condition is satisfied the commands will be executed, otherwise not. <br>
+_Note_: no amount will be subtracted from the player; if you want the price to be paid, set the command **/take** in the command line.
+
+### Required item
+Sets the item that the player must have in order to execute commands (see [below](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#command)). <br>
+On clicking the item, the plugin checks that the player has the item in his inventory: if the condition is met, the item is removed and the commands are executed, otherwise nothing is done.
+
+### Command
+Specifies the commands executed when the item is clicked, if any conditions present ([`Price`](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#price-and-currency) and [`Required item`](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#required-item)) are satisfied.
+If you want the command to be executed by the player, insert `player:` before the command. If you want the command to be executed by the console, put `console:` before the command. If no specification is given, the command is executed by the console by default.
+Use '`;`' to separate more commands. Use the placeholder `%player` to get the name of the player.
+
+Examples: <br>
+```yaml
+# The player runs the /trophies command (if they have permissions)
+Command: 'player: trophies'
+```
+```yaml
+# The console executes the /tell command
+Command: 'console: tell %player You bought an apple!'
+```
+```yaml
+# The console executes the /tell command
+Command: 'tell %player You bought an apple!'
+```
+```yaml
+# The console executes the command /take and /give
+Command: 'console: take 100 gold %player; console: give %player apple 1'
+```
