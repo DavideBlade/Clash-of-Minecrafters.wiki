@@ -344,7 +344,7 @@ The players that are expected to perform the most operations (e.g. the most acti
 Menus can be used as general menus, e.g. server navigation menus (items that teleport to the island, spawn...) or as shops for items.
 ### Settings
 * **Row**: number of menu lines, between 1 and 6 inclusive
-* **Title**: title of the menu (use '&' for colors)
+* **Title**: title of the menu (use `&` for colors)
 
 Example of inventory with 3 `rows` and `title` "Inventory":
 <br>
@@ -364,12 +364,12 @@ Materials lists for each version:
 * [1.14](https://helpch.at/docs/1.14.4/org/bukkit/Material.html)
 
 ### Name
-The display name is the first line that appears in the tooltip when you hover over the item. You can use [colors](https://static.planetminecraft.com/files/resource_media/screenshot/1411/pic7812.jpg) with the '&' character. <br>
+The display name is the first line that appears in the tooltip when you hover over the item. You can use [colors](https://static.planetminecraft.com/files/resource_media/screenshot/1411/pic7812.jpg) with the `&` character. <br>
 
 ![Display name](https://i.imgur.com/P6h9wp4.png)
 
 ### Lore
-Additional rows appearing below the name in the tooltip. You can use [colors](https://static.planetminecraft.com/files/resource_media/screenshot/1411/pic7812.jpg) with the '&' character. <br>
+Additional rows appearing below the name in the tooltip. You can use [colors](https://static.planetminecraft.com/files/resource_media/screenshot/1411/pic7812.jpg) with the `&` character. <br>
 ![Lore](https://i.imgur.com/WYH3WIx.png)
 
 ### Durability
