@@ -414,9 +414,9 @@ Naturally, the slot cannot exceed the size of the menu. So, for example, if you 
 ![Slot numbering](https://i.imgur.com/VSnqa1h.png)
 
 ### Required balance
-Balance required to execute commands (see [below](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#command)). Format: `<amount>, <currency>` where `<currency>` can be only gems, gold or elixir. <br>
+Balance required to execute commands (see [below](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#command)). Format: `<amount>, <currency>` (`<currency>` can be only gems, gold or elixir). <br>
 On clicking the item, before executing the commands, the plugin checks that the player has the required amount: if the condition is satisfied the commands will be executed, otherwise not. <br>
-_Note_: no amount will be subtracted from the player; if you want a price to be paid, set the command **/take** in the command line.
+_Note_: no amount will be subtracted from the player; if you want the player to pay a price, add the command **/take** in the command line.
 
 ### Required item
 Sets the item that the player must have (as a cost) in order to execute commands (see [below](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#command)). <br>
