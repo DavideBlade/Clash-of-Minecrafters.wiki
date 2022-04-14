@@ -413,16 +413,18 @@ Naturally, the slot cannot exceed the size of the menu. So, for example, if you 
 <br><br>
 ![Slot numbering](https://i.imgur.com/VSnqa1h.png)
 
-### Price and currency
-This is the price of the item. On clicking the item, before executing the commands (see [below](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#command)), the plugin checks that the player has the required value: if the condition is satisfied the commands will be executed, otherwise not. <br>
-_Note_: no amount will be subtracted from the player; if you want the price to be paid, set the command **/take** in the command line.
+### Required balance
+Sets the balance the player must have in order to execute commands (see [below](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#command)). <br>
+Format: `<amount>, <currency>` where `<currency>` can be only gems, gold or elixir. <br>
+On clicking the item, before executing the commands, the plugin checks that the player has the required amount: if the condition is satisfied the commands will be executed, otherwise not. <br>
+_Note_: no amount will be subtracted from the player; if you want a price to be paid, set the command **/take** in the command line.
 
 ### Required item
 Sets the item that the player must have in order to execute commands (see [below](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#command)). <br>
 On clicking the item, the plugin checks that the player has the item in his inventory: if the condition is met, the item is removed and the commands are executed, otherwise nothing is done.
 
 ### Command
-Specifies the commands executed when the item is clicked, if any conditions present ([`Price`](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#price-and-currency) and [`Required item`](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#required-item)) are satisfied.
+Specifies the commands executed when the item is clicked, if any conditions present ([`Required balance`](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#required-balance) and [`Required item`](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#required-item)) are satisfied.
 If you want the command to be executed by the player, insert `player:` before the command. If you want the command to be executed by the console, put `console:` before the command. If no specification is given, the command is executed by the console by default.
 Use '`;`' to separate more commands. Use the placeholder `%player` to get the name of the player.
 
