@@ -445,3 +445,12 @@ Command: 'tell %player You bought an apple!'
 # The console executes the command /take and /give
 Command: 'console: take 100 gold %player; console: give %player apple 1'
 ```
+
+***
+
+# Extractors
+In this part you can define the statistics of each extractor level. It covers both gold and elixir extractors. <br><br>
+
+**Production** &rarr; This is the hourly production of the extractor. Only integers are allowed (no decimals). <br>
+**Price** &rarr; Price to purchase the extractor. Integers only (no decimals). <br>
+**Currency** &rarr; Currency of the price ([here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies) the list of currencies).
