@@ -449,8 +449,17 @@ Command: 'console: take 100 gold %player; console: give %player apple 1'
 ***
 
 # Extractors
-In this part you can define the statistics of each extractor level. It covers both gold and elixir extractors. <br>
+In this part you can define the statistics of each level of the extractors. It covers both gold and elixir extractors. <br>
 
 **Production** &rarr; This is the hourly production of the extractor. Only integers are allowed (no decimals). <br>
 **Price** &rarr; Price to purchase the extractor. Integers only (no decimals). <br>
+**Currency** &rarr; Currency of the price ([here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies) the list of currencies).
+
+***
+
+# Archer towers
+In this part you can define the statistics of each level of the archer's towers. <br>
+
+**Damage** &rarr; Damage (in hearts) of the archer's tower. Decimal numbers are allowed. <br>
+**Price** &rarr; Price to buy tower. Integers only (no decimals). <br>
 **Currency** &rarr; Currency of the price ([here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies) the list of currencies).
