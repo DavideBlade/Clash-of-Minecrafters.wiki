@@ -404,6 +404,9 @@ In brief:
 Specifies the list of patterns to be applied to the banner, in the order they are listed. Format: `<color>, <pattern>`. <br>
 The `<color>` is the dye color ([list of dye colors](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html)) and `<pattern>` is the pattern code ([list of pattern codes](https://minecraft.fandom.com/wiki/Banner/Patterns)).
 
+### Attributes
+Specifies whether item details (e.g. enchantments) are to be displayed. If set to `false`, the information will be hidden, otherwise displayed.
+
 ### Slot
 Number of the slot in which the created item is to be placed. <br>
 Naturally, the slot cannot exceed the size of the menu. So, for example, if you have an inventory of 1 line you cannot use a slot number greater than 8.
