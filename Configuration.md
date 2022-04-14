@@ -469,4 +469,4 @@ In this part you can define the statistics of each level of the archer's towers.
 # Clan
 This part is responsible for defining the levels for clans and the exp needed to progress. <br>
 
-**Exp required** &rarr; Exp required to progress to the next level.
+**Exp required** &rarr; Exp required to progress to the next level. Integers only (no decimals).
