@@ -423,7 +423,7 @@ Sets the item that the player must have (as a cost) in order to execute commands
 On clicking the item, the plugin checks that the player has the item in his inventory: if the condition is met, the item is removed and the commands are executed, otherwise nothing is done.
 
 ### Command
-Specifies the commands executed when the item is clicked, if any conditions present ([`Required balance`](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#required-balance) and [`Required item`](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#required-item)) are satisfied.
+Specifies the commands executed when the item is clicked, if and only if all eventual conditions ([`Required balance`](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#required-balance) and/or [`Required item`](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#required-item)) are satisfied.
 If you want the command to be executed by the player, insert `player:` before the command. If you want the command to be executed by the console, put `console:` before the command. If no specification is given, the command is executed by the console by default.
 Use '`;`' to separate more commands. Use the placeholder `%player` to get the name of the player.
 
