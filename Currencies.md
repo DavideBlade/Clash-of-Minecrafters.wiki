@@ -1,4 +1,3 @@
-# Currencies
 There are 3 in-game currencies (in addition to trophies):
 - Gold
 - Elixir
