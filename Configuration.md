@@ -386,8 +386,9 @@ List of enchantments can be found [here](https://minecraft.fandom.com/el/wiki/En
 You can colour the leather armor as you wish using the RGB model. Format: `<red>, <green>, <blue>` (each value must be between 0 and 255). <br>
 You can use [this](https://coolors.co/color-picker) fantastic tool to create the colour you prefer and retrieve the RGB values.
 
-
 ### Head
+Sets the skull owner whose skin is to be displayed (the material must be `player_head`). The owners (with their skins) can be found [here](https://it.namemc.com/). <br>
+
 Skins are downloaded from both the server and the client: when creating menus (when executing the **/open** command) skins are downloaded from the server (in a method that does not freeze/delay the server and generally takes a fraction of a second). Once downloaded, the menu is shown to the player.
 <br>Subsequently, these skins must also be downloaded from the client for rendering. This operation takes a variable amount of time depending on the number of heads in the menu but generally takes less than 1 second and does not cause lag in the client (the player can click on a head even if it has not yet displayed the skin).
 
