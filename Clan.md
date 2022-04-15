@@ -1,3 +1,5 @@
+Clans are sort of teams that can group together a limited number of players so that they can play together without _damaging_ each other. <br>
+
 When a player enters in the server can choose a clan created by another player (**/clan join**) or create one (**/clan create**). The player will only be able to join if the clan is not already full. <br>
 To leave the clan players can use the **/clan leave** command. <br>
 
