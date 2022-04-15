@@ -12,20 +12,22 @@ If you want to see the full default configuration, click the spoiler below.
 ############################################################
 # Clash of Minecrafters' configuration file
 # Spigot page: https://www.spigotmc.org/resources/clash-of-minecrafters.31180/
-# For more informations and complete tutorial please visit: https://github.com/DavideBlade/Clash-of-Minecrafters/wiki
+# For more information visit: https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration
 
-# Language of messages. At the moment there is only "it" and "en". No other values are accepted.
+# Language of messages. Only "en" and "it" allowed.
 Locale: en
-# Set the number of max expansions (in all directions) for island. Each expansion is large 16x16 blocks (a chunk). Note: maximum expansions are 120.
+# Number of expansions (in all directions) for villages.
 Max expansions: 8
-# Set the default spawn for all players. Format: <worlds name>, <x>, <y>, <z>.
+# Set the default spawn for all players.
 Default spawn: world, 0.5, 72, 0.5
-# Set the reward for killing the guardian of an island during a raid. Currency can be gems, gold or elixir.
+# Set the reward for killing the guardian of a village during a raid.
+# Currency can only be "gems", "gold" or "elixir".
 Raid rewards:
   Amount: 10
   Currency: gems
   Trophies won: 25
-# Sets the digit which will be removed in case in which the player dies or quit during the raid. Currency can be gems, gold or elixir.
+# Penalty received by a player who leaves or is killed by the village guardian during a raid.
+# Currency can only be "gems", "gold" or "elixir".
 Raid failure:
   Amount: 5
   Currency: gems
@@ -38,11 +40,11 @@ Elixir extractor schematic: false
 Gold extractor schematic: false
 # Archers tower's schematic should use WorldEdit?
 Archer schematic: false
-# How many players can stay in a clan? Note: a big number can cause lag.
+# How many players can stay in a clan?
 Max players per clan: 15
 # How many exp must receive the attacker's clan if raid has been successful?
 Exp for raid: 2
-# MySQL part
+# MySQL data
 MySQL:
   Enabled: false
   Host: localhost
@@ -51,7 +53,7 @@ MySQL:
   Password: pass
 # Set to false if plugin doesn't check for new updates.
 Check for update: true
-# Set the starting balance for new player. Set to 0 to not give that currency.
+# Set the starting balance for new players. Set to 0 to not give that currency.
 Starting balance:
   Gold: 45
   Elixir: 45
@@ -59,16 +61,13 @@ Starting balance:
 # Set the number of players that should be in the cache.
 # The players that are expected to perform the most operations
 # (e.g. the most active players on the server) will be cached.
-# The larger this number is, The larger this number is, the higher
-# memory consumption will be as well as the faster the response
-# speed of operations (e.g. searching for player data).
 Max player cache: 1500
+
 ############################################################
 # +------------------------------------------------------+ #
 # |                         MENU                         | #
 # +------------------------------------------------------+ #
 ############################################################
-# Wiki page: https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration
 # Row - is the number of menu rows - REQUIRED
 # Title - menu title - REQUIRED
 # Item - item material - REQUIRED
@@ -76,18 +75,14 @@ Max player cache: 1500
 # Lore - lore of the item - OPTIONAL
 # Durability - item's durability - OPTIONAL
 # Enchantments - item enchantments - OPTIONAL
-# Color - item color in RGB (applicable only to leather armor) - OPTIONAL
-# Skull - head owner - owner of the head skin to be used (e.g. https://it.namemc.com/profile/DavideBlade.1 - https://mcuuid.net/?q=DavideBlade) - OPTIONAL
-# Banner - color (https://minecraft.fandom.com/wiki/Banner#Metadata) & pattern code (https://minecraft.fandom.com/wiki/Banner/Patterns) - OPTIONAL
-# Attributes - whether the details (e.g. enchantments) of the item are to be displayed - OPTIONAL
+# Color - item color in RGB - OPTIONAL
+# Skull - name of the head owner - OPTIONAL
+# Pattern - banner pattern(s) - OPTIONAL
+# Attributes - details of the item (e.g. enchantments) are to be displayed? - OPTIONAL
 # Slot - is the slot number where item will be placed - REQUIRED
-# Price & currency - is the value the player must have in order to execute the command - OPTIONAL
+# Required balance - is the value the player must have in order to execute the command - OPTIONAL
 # Required item - is the item that the player must have in order to execute the command - OPTIONAL
-# Command - is the command executed by player (player: ) or by console (console: ) when a player clicks on the item. Use ';' to separate more commands - OPTIONAL
-# DETAILS:
-# 1) With "Price" the plugin only checks that the player has enough currency and then executes the commands (no other action is performed)
-# 2) With "Required item" the item is removed and then the commands are executed
-# 3) If the player does not have the item and/or the price, no command/action is executed
+# Command - command executed by player (player: ) or by console (console: ) on item click. Use ';' for multiple commands - OPTIONAL
 Menus:
   Main:
     Settings:
@@ -100,6 +95,7 @@ Menus:
         Enchantments:
           - unbreaking, 3
         Color: '255, 0, 0'
+        Attributes: false
         Slot: 0
         Command: 'player: com help'
       Island:
@@ -154,16 +150,14 @@ Menus:
           - ''
           - '&cIt gives you an apple'
         Slot: 3
-        Price: 100
-        Currency: gold
+        Required balance: '100, gold'
         Command: 'console: tell %player You bought an apple!; console: take 100 gold %player; console: give %player apple 1'
       Cake:
         Item: cake
         Lore:
           - '&cBuy a cake for 50 gems!'
         Slot: 5
-        Price: 50
-        Currency: gems
+        Required balance: '50, gems'
         Command: 'tell %player You bought a cake!; take 50 gems %player; give %player cake 1'
 
   Tools:
@@ -180,6 +174,7 @@ Menus:
         Slot: 4
         Required item: iron_sword
         Command: 'tell %player You sold an iron sword!; add 15 gems %player'
+
 ############################################################
 # +------------------------------------------------------+ #
 # |                     EXTRACTORS                       | #
@@ -187,8 +182,8 @@ Menus:
 ############################################################
 # Configuration covering both elixir and gold extractors.
 # Production - is the production in one hour of an extractor.
-# Price - is the price for buy this extractor.
-# Currency - is the currency of the price. Choose between gems, gold or elixir.
+# Price - is the price for buy the extractor.
+# Currency - is the currency of the price.
 Extractors:
   1:
     Production: 12
@@ -230,6 +225,7 @@ Extractors:
     Production: 1000
     Price: 4000
     Currency: gems
+
 ############################################################
 # +------------------------------------------------------+ #
 # |                     ARCHER TOWERS                    | #
@@ -237,7 +233,7 @@ Extractors:
 ############################################################
 # Damage - is the damage (in hearts) of the archer tower.
 # Price - is the price for buy this archer tower.
-# Currency - is the currency of the price. Choose between gems, gold or elixir.
+# Currency - is the currency of the price.
 ArcherTowers:
   1:
     Damage: 0.5
@@ -259,9 +255,10 @@ ArcherTowers:
     Damage: 2.8
     Price: 510
     Currency: gems
+
 ############################################################
 # +------------------------------------------------------+ #
-# |                        CLANS                         | #
+# |                         CLAN                         | #
 # +------------------------------------------------------+ #
 ############################################################
 # Exp required - is the experience required for bring up the clan to next level.
@@ -275,7 +272,7 @@ Clans:
   4:
     Exp required: 4800
   5:
-    Exp required: 9999
+    Exp required: 10000
 ```
 </details>
 
