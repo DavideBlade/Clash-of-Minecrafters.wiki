@@ -1,6 +1,6 @@
 Buildings are stored on file and can be changed as desired at any time. <br>
 
-# File formats
+# File format
 There are two formats for building files: the WorldEdit one (which requires the plugin) and the internal one (which does not require any dependency), which however is not recommended as it does not have some features. <br>
 The WorldEdit format uses .schematic files while the internal format uses .schem files. <br>
 To learn how to modify a construction read the related FAQ [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#building-help).
