@@ -12,4 +12,4 @@ There are currently 4 constructions:
 - Elixir extractor
 - Gold extractor
 
-Except for the island, buildings can generally be upgraded (**/upgrade**) by spending in-game currencies. Each level will give better statistics, configurable in config.yml.
+Except for the island, buildings can generally be upgraded (**/upgrade**) by spending in-game currencies. Each level will give better statistics, configurable in config.yml (read the [dedicated page](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration)).
