@@ -53,8 +53,8 @@ Get your balance.
 
 ***
 
-### `/open <shop name> [player]`
-Open specified shop.
+### `/open <menu> [player]`
+Open the searched menu. If the player is also specified, the menu is shown to the target.
 
 ***
 
