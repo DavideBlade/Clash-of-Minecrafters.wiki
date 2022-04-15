@@ -1,3 +1,7 @@
+# General help
+###### What happens when a player joins the server?
+Every time players join the server they are automatically teleported to the spawn set in the config. At spawn you could for example provide information about game play and main commands. This can be done by using informative signs or by placing NPCs that perform certain actions when clicked (for this an external plugin is needed: CoM does not provide this functionality at the moment).
+
 # Building help
 ###### How i can edit island's schematic?
 - **Clash of Minecrafters' method**: create a building and get the coordinates of the two opposite corners within which is located the construction. Type the [command to save schematic](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Commands) replacing variables (x1, y1, z1, x2, y2, z2) with the coordinates taken previously. Go to schematics folder (**/plugins/CoM/Schematics**) and you will find your new "schem" file. <br></br>
