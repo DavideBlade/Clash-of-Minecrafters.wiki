@@ -6,24 +6,5 @@ This can be done by using informative signs or by placing NPCs that perform cert
 <br><br>
 ***
 
-# Buildings
-There are 3 types of constructions at the moment:
-- Archer Tower
-<screen>.
-- Elixir extractor
-<screen>.
-- Gold extractor
-<screen>
-
-Each building can be upgraded (/upgrade) by spending in-game currencies.
-<screen GUI /upgrade>.
-The higher the level of the extractors, the higher their hourly production.
-The higher the level of the archer tower, the more damage it will inflict on invaders.
-The upgrades of the 3 structures are configurable:
-<screen config>.
-
-<br><br>
-***
-
 # Trophies
 Each player has own **trophies** that can be won or lost during the raids. To check how many trophies has a player just use the command _/trophies_.
