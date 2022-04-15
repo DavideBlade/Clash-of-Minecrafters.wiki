@@ -16,5 +16,4 @@
   * [Building list](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Buildings#https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Buildings#building-list)
 * [Clan](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Clan)
 * [Wars and raids](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Wars-and-raids)
-* [Screenshots](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Screenshots)
 * [FAQ](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ)
