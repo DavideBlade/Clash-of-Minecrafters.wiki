@@ -6,13 +6,6 @@ This can be done by using informative signs or by placing NPCs that perform cert
 <br><br>
 ***
 
-# Clans
-When a player enters in the server can choose a **clan** created by another player (_/clan join_) or create one (_/clan create_).
-The clans have different levels for which is required always more experience. A clan can get experience only through the raids of its members.
-
-<br><br>
-***
-
 # Islands
 The world 'Islands' is automatically generated and does not need a world manager.
 It is an empty world that will contain the individual "islands" created by players with the /island command.
