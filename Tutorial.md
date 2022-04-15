@@ -36,11 +36,5 @@ The players can also buy items or other stuff in the **shop** (configurable in t
 <br><br>
 ***
 
-# Wars and raids
-Each hour start a clan **war** which lasts an hour (for check the war's status use the command _/war state_). In this time period, the players can do **raids** (_/raid_) into enemy islands. If the raid is won (by killing the island's guardian with 20 hearts), the raider gets a reward (in gold, elixir or gems), EXP for the own clan and some trophies. If it's lost, the raider will lose the trophies and resources.
-
-<br><br>
-***
-
 # Trophies
 Each player has own **trophies** that can be won or lost during the raids. To check how many trophies has a player just use the command _/trophies_.
