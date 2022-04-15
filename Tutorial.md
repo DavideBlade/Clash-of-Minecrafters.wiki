@@ -25,11 +25,5 @@ The upgrades of the 3 structures are configurable:
 <br><br>
 ***
 
-# Shop
-The players can also buy items or other stuff in the **shop** (configurable in the config and usable with the command _/shop_) using gems, gold or elixir.
-
-<br><br>
-***
-
 # Trophies
 Each player has own **trophies** that can be won or lost during the raids. To check how many trophies has a player just use the command _/trophies_.
