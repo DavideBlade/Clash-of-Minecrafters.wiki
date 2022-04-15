@@ -6,11 +6,6 @@ This can be done by using informative signs or by placing NPCs that perform cert
 <br><br>
 ***
 
-# Islands
-The world 'Islands' is automatically generated and does not need a world manager.
-It is an empty world that will contain the individual "islands" created by players with the /island command.
-The islands represent the players' villages where they can place their various buildings.
-The players can create an **island** (_/island_) where they can build whatever they want (like on SkyBlock server). When the island is attacked, will spawn a guardian and an archer (if the player has bought the archer tower) which will defend the island from enemy incursions. In their island, it is also possible to construct a gold **extractor**, one of the elixir and one **tower of the archers** by buying them with gold, elixir or gems in the shop (_/upgrade_).
 # Buildings
 There are 3 types of constructions at the moment:
 - Archer Tower
