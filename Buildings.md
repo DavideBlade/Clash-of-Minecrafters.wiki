@@ -15,7 +15,7 @@ The WorldEdit format uses `.schematic` files while the internal format uses `.sc
 To learn how to modify a construction read the related FAQ [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#building-help).
 
 # Edit schematic
-Depending on the format used (read above), there are 2 methods:
+Depending on the format used, there are 2 methods to change the constructions:
 - **Internal format**: create a building and get the coordinates of two opposite corners within which is located the construction. Use the command **/schem save** replacing variables (x1, y1, z1, x2, y2, z2) with the coordinates taken previously. Go to schematics folder (`/plugins/CoM/Schematics`) and you will find your new `.schem` file. <br>
 _Note: if there is already a file with the same name, it will be replaced._
 
