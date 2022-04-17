@@ -5,9 +5,9 @@ Every time players join the server they are automatically teleported to the spaw
 # Building help
 ###### How can I edit the building schematics?
 - **Internal method**: create a building and get the coordinates of two opposite corners within which is located the construction. Use the command **/schem save** replacing variables (x1, y1, z1, x2, y2, z2) with the coordinates taken previously. Go to schematics folder (`/plugins/CoM/Schematics`) and you will find your new `.schem` file. <br>
-_Note: if there is already a file with specified name it will be replaced._
+_Note: if there is already a file with the same name, it will be replaced._
 
-- **WorldEdit method**: create the schematic of the building you want to use with WorldEdit, MCEdit or other software that uses the new [Sponge](https://github.com/SpongePowered/Schematic-Specification) format or the old [MCEdit](http://www.mcedit.net/) (both versions are supported thanks to a legacy compatibility layer provided by the WorldEdit plugin). Then move the `.schematic` file to the folder `/plugins/CoM/Schematics`. <br>
+- **WorldEdit method**: create the schematic of the building you want to use with WorldEdit, MCEdit or other software that uses the new [Sponge](https://github.com/SpongePowered/Schematic-Specification) format or the old [MCEdit](http://www.mcedit.net/) (both versions are supported thanks to a legacy compatibility layer provided by the WorldEdit plugin). Then move the generated `.schematic` file to the folder `/plugins/CoM/Schematics`. <br>
 
 For both methods, there is no need to restart the server. <br>
 The `.schem` or `.schematic` files must have specific names in order to be detected, as listed below:
