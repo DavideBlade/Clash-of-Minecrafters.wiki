@@ -10,13 +10,13 @@ _Note: if there is already a file with the same name, it will be replaced._
 - **WorldEdit method**: create the schematic of the building you want to use with WorldEdit, MCEdit or other software that uses the new [Sponge](https://github.com/SpongePowered/Schematic-Specification) format or the old [MCEdit](http://www.mcedit.net/) (both versions are supported thanks to a legacy compatibility layer provided by the WorldEdit plugin). Then move the generated `.schematic` file to the folder `/plugins/CoM/Schematics`. <br>
 
 For both methods, there is no need to restart the server. <br>
-The `.schem` or `.schematic` files must have specific names in order to be detected, as listed below:
+Listed below are the names that `.schem` or `.schematic` files must have in order to be detected, depending on the construction they represent:
 Building | File name
 ------------ | -------------
-Island | Island.schematic
-Archer tower| ArcherTower.schematic
-Elixir extractor | ElixirExtractor.schematic
-Gold extractor | GoldExtractor.schematic
+Island | Island
+Archer tower| ArcherTower
+Elixir extractor | ElixirExtractor
+Gold extractor | GoldExtractor
 
 ###### How i can get the buildings?
 Open the GUI with **/upgrade** command. Click on an item in the menu and, if you have enough money, you can get the selected building that will be automatically positioned at the place where you are (you must be on your island).
