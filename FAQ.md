@@ -6,8 +6,8 @@ Every time players join the server they are automatically teleported to the spaw
 ###### How can I edit the building schematics?
 You can find all the information in the [dedicated section](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Buildings#edit-schematic) on the [buildings page](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Buildings).
 
-###### How i can get the buildings?
-Open the GUI with **/upgrade** command. Click on an item in the menu and, if you have enough money, you can get the selected building that will be automatically positioned at the place where you are (you must be on your island).
+###### How can I get the buildings (extractors, archer tower...)?
+With the **/upgrade** command: click on an item in the menu and, if you have enough funds, you can get the selected building which will automatically be placed in the place where you are (you must be on your island).
 
 ###### I can destroy the building. Why?
 Everyone can destroy their buildings as they may be annoying to some players. Obviously, if a building is destroyed, you won't lose anything. (Eg. If I destroy the gold extractor, I will continue to receive gold from the extractor).
