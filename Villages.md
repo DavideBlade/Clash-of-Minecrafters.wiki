@@ -1,9 +1,25 @@
 The players' villages (created with the **/island** command) are represented by islands generated in the "Islands" world. <br>
-This is a void world, automatically generated, and does not need any world manager. <br>
 
+# World of islands
+The "Islands" world is an empty, automatically generated world that does not need any world manager. <br>
+The players' villages are placed all over the world from `x = z = 30,000,000` to `x = z = -30,000,000`. Between villages there is a fixed distance of 256 blocks where nothing can be built (unless you have permission). <br>
+
+World rules:
+Rules | Value
+------------ | -------------
+doDaylightCycle | true
+doMobSpawning | false
+keepInventory | false
+mobGriefing | false
+showDeathMessages | false
+PvP | Disabled
+Difficulty | Easy
+AutoSave | true
+Animal spawn | false
+
+# Functionality
 Within their own village players can build and destroy (like on a SkyBlock server) and can place buildings, such as the archer's tower or the extractors, purchased in the shop (**/upgrade**) with gems, gold or elixir. <br>
 Each village has a maximum size (based on the expansions specified in the config.yml and the size of the schematic) out of which it is not possible to interact in any way. <br>
-Between villages there is a fixed distance of 256 blocks where nothing can be built (unless you have permission). <br>
 
 Players can teleport to their own island with the **/island** command and can move the spawn with the **/island setspawn** command. <br>
 
