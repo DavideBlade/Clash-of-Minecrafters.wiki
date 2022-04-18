@@ -15,5 +15,12 @@ Everyone can destroy their buildings as they may be annoying to some players. Ob
 ***
 
 # Player data help
-###### How saves the information of players?
-Each premium player has an UUID that allows to recognise him even if he changes the name. Each player who will join the server will have its own personal file which will have his name and his UUID. Each file of the players can be found in "Players" folder.
+###### Where can I find the data of a player?
+Each player on the server has his own file (in the `Players` folder) named with his UUID. <br>
+
+The UUID is generated in 2 different ways depending on the mode in which the server is running:
+* online-mode: if the server is in online-mode, the UUID of the players is permanent even if the name changes (for example, my UUID will be always and only `a1793bf6-20d4-48a9-92cd-8182a8d6a236`, even if one day I will change the name of my account)
+* offline-mode: UUIDs are generated based on the player's name, so when the name changes, the UUID will change
+So, in offline-mode, if a player changes name, his progress will be automatically lost. On the other hand, in the online-mode, players will not lose their data when their name is changed.
+
+**Note**: if for some reason the server switches from online mode to offline mode or vice versa, the method used to create UUIDs will also change, generating serious inconsistencies!
