@@ -14,29 +14,6 @@ Everyone can destroy their buildings as they may be annoying to some players. Ob
 
 ***
 
-# Island help
-###### Island world
-Rules | Value
------------- | -------------
-doDaylightCycle | true
-doMobSpawning | false
-keepInventory | false
-mobGriefing | false
-showDeathMessages | false
-PvP | Disabled
-Difficulty | Easy
-AutoSave | true
-Animal spawn | false
-
-* It is created and loaded automatically without the need of worlds managers.
-* It is an empty world.
-* The world name is "Islands".
-
-###### Where it creates the islands?
-The islands are created in "Islands" world (already created and managed by the plugin). The islands are placed all over the world starting to 30,000,000 to -30,000,000.
-
-***
-
 # Player data help
 ###### How saves the information of players?
 Each premium player has an UUID that allows to recognise him even if he changes the name. Each player who will join the server will have its own personal file which will have his name and his UUID. Each file of the players can be found in "Players" folder.
