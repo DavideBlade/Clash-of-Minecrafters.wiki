@@ -3,6 +3,7 @@ The players' villages (created with the **/island** command) are represented by 
 # World of islands
 The "Islands" world is an empty, automatically generated world that does not need any world manager. <br>
 The players' villages are placed all over the world from `x = z = 30,000,000` to `x = z = -30,000,000`. Between villages there is a fixed distance of 256 blocks where nothing can be built (unless you have permission). <br>
+For better fairness among players, only `plains` biome will exist in this world. <br>
 
 World rules:
 Rules | Value
