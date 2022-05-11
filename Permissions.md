@@ -30,5 +30,5 @@ Each indentation level indicates the permissions that the root inherits. For exa
     - **com.command.shop**: gives access to use _/shop_ command.
     - **com.command.balance**: gives access to use _/balance_ command.
     - **com.command.upgrade**: gives access to use _/upgrade_ command.
-    - **com.command.trophies**: gives access to use /trophies command.
-    - **com.command.extractors**: gives access to use /extractors command.
+    - **com.command.trophies**: gives access to use _/trophies_ command.
+    - **com.command.extractors**: gives access to use _/extractors_ command.
