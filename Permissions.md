@@ -28,3 +28,4 @@
     - **com.command.balance**: gives access to use _/balance_ command.
     - **com.command.upgrade**: gives access to use _/upgrade_ command.
     - **com.command.trophies**: gives access to use /trophies command.
+    - **com.command.extractors**: gives access to use /extractors command.
