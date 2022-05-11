@@ -80,3 +80,13 @@ Save a schematic between specified blocks.
 
 ### `/schem list`
 List all available schematics.
+
+***
+
+### `/extractors`
+Show details (level, capacity, resources they produced...) of your own extractors.
+
+***
+
+### `/extractors collect`
+Collects the resources contained in the extractor.
