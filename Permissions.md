@@ -1,3 +1,6 @@
+By default, all permissions are given only to operators (`/op`). Therefore, if permissions are not explicitly given, no user can execute any command.
+
+Each indentation level indicates the permissions that the root inherits. For example, `com.commands.*` provides all permissions found indented one more level (thus all those beginning with `com.command.`).
 - **com.*** - Gives access to all Clash of Minecrafters' permissions.
   - **com.island.*** - Gives access to build, drop, pick-up and interact with items in all islands.
     - **com.island.build**: gives access to build on island's world.
