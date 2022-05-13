@@ -12,6 +12,12 @@ With the **/upgrade** command: click on an item in the menu and, if you have eno
 ###### I can destroy the building. Why?
 Everyone can destroy their buildings as they may be annoying to some players. Obviously, if a building is destroyed, you won't lose anything. (Eg. If I destroy the gold extractor, I will continue to receive gold from the extractor).
 
+###### How do the extractors work? How do they produce resources?
+Extractors, from the moment they are purchased in the shop (`/upgrade`), start extracting resources regardless of whether the player is online or not. When the maximum capacity is reached, the extractors will stop. <br>
+Depending on the level the player has unlocked, the extractors will produce more or less, will have more or less capacity to hold resources, etc. These statistics are all configurable (see [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#extractors)). <br>
+To check own extractors (such as how many resources they contain) can be used the `/extractors` command. To collect resources you can use the `/extractors collect` command. <br>
+When you upgrade an extractor, the resources are automatically collected.
+
 ***
 
 # Player data help
