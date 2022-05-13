@@ -450,7 +450,8 @@ In this part you can define the statistics of each level of the extractors. It c
 
 **Production** &rarr; This is the hourly production of the extractor. Only integers are allowed (no decimals). <br>
 **Price** &rarr; Price to purchase the extractor. Integers only (no decimals). <br>
-**Currency** &rarr; Currency of the price ([here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies) the list of currencies).
+**Currency** &rarr; Currency of the price ([here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies) the list of currencies). <br>
+**Capacity** &rarr; Maximum capacity of the extractor. Integers only (no decimals).
 
 ***
 
