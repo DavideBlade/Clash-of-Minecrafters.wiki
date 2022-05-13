@@ -181,50 +181,61 @@ Menus:
 # +------------------------------------------------------+ #
 ############################################################
 # Configuration covering both elixir and gold extractors.
-# Production - is the production in one hour of an extractor.
-# Price - is the price for buy the extractor.
+# Production - is the hourly production of the extractor
+# Price - is the price to buy the extractor.
 # Currency - is the currency of the price.
+# Capacity - is the maximum capacity of the extractor.
 Extractors:
   1:
     Production: 12
     Price: 10
     Currency: gems
+    Capacity: 576
   2:
     Production: 20
     Price: 30
     Currency: gems
+    Capacity: 960
   3:
     Production: 43
     Price: 80
     Currency: gems
+    Capacity: 2064
   4:
     Production: 60
     Price: 150
     Currency: gems
+    Capacity: 2880
   5:
     Production: 100
     Price: 235
     Currency: gems
+    Capacity: 4800
   6:
     Production: 202
     Price: 650
     Currency: gems
+    Capacity: 9696
   7:
     Production: 300
     Price: 1000
     Currency: gems
+    Capacity: 14400
   8:
     Production: 470
     Price: 2000
     Currency: gems
+    Capacity: 22560
   9:
     Production: 750
     Price: 2650
     Currency: gems
+    Capacity: 36000
   10:
     Production: 1000
     Price: 4000
     Currency: gems
+    Capacity: 48000
 
 ############################################################
 # +------------------------------------------------------+ #
