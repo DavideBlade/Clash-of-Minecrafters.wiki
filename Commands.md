@@ -23,7 +23,7 @@ Leave your clan.
 
 ***
 
-### `/island`
+### `/island` or `/is`
 Create and go to island.
 
 ***
@@ -48,7 +48,7 @@ Search an island of enemies to attack.
 
 ***
 
-### `/balance`
+### `/balance` or `/bal`
 Get your balance.
 
 ***
