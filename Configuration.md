@@ -332,7 +332,8 @@ As opposed to the previous setting, here we specify what is to be subtracted fro
 Exp is used to increase the level of the clan (see below). <br><br>
 
 
-**MySQL** &rarr; MySQL database data required to establish a connection. Only player data will be stored in the database (if enabled). Other data will be saved on files. <br><br>
+**MySQL** &rarr; MySQL database data required to establish a connection. <br>
+Only player data will be stored in the database (if enabled). Other data will be saved on files. <br><br>
 
 
 **Check for update** &rarr; Specifies whether or not the plugin should check if any new versions have been released. <br>
