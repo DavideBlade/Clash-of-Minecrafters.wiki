@@ -333,7 +333,7 @@ Exp is used to increase the level of the clan (see below). <br><br>
 
 
 **MySQL** &rarr; MySQL database data required to establish a connection. <br>
-Only player data can optionally be saved on file (YAML) or on a MySQL database (which must be enabled in this section). Other data will be saved to file regardless. <br><br>
+Only player data can optionally be saved on file (YAML) or on a MySQL database (which, in case, must be enabled in this section). Other data will be saved to file regardless. <br><br>
 
 
 **Check for update** &rarr; Specifies whether or not the plugin should check if any new versions have been released. <br>
