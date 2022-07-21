@@ -9,4 +9,11 @@ Players can also obtain elixir and gold through purchased extractors and can obt
 
 Currencies can also be used to buy buildings, such as extractors or defence towers. Once purchased, it is also possible to upgrade them (command **/upgrade**). <br>
 
-Players can check their balance with the **/balance** command or using the scoreboard on the right.
+Players can check their balance with the **/balance** command or using the scoreboard on the right. <br>
+
+The upper limits of the currencies are the following:
+| Currency | Limit |
+| ---      | --- |
+| Gold | 2147483647 |
+| Elixir | 2147483647 |
+| Gems | 2147483647 |
