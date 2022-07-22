@@ -18,7 +18,7 @@ Below a short list of the characteristics of the 2 formats. <br>
 | --- | --- | --- |
 | File size | Small | Medium/large |
 | Support for entities (mobs, paintings, item frames...)? | Yes | No |
-| Support for container blocks (e.g., chests, brewing stands...)? | Yes | No |
+| Support for container blocks (chests, brewing stands...)? | Yes | No |
 | Support for signs? | Yes | No |
 
 To learn how to modify a construction read the related FAQ [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#building-help).
