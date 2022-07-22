@@ -326,7 +326,8 @@ As opposed to the previous setting, here we specify what is to be subtracted fro
 <br>
 
 
-**Max players per clan** &rarr; Specifies the maximum number of players a clan can contain. <br><br>
+**Max players per clan** &rarr; Specifies the maximum number of players a clan can contain. <br>
+If you decrease the maximum number of players that can be in a clan this will not be strictly retroactive. This means that if there is a clan with 100 players and the limit is decremented to 50, that clan will still contain those 100 players (who will not be removed); more will not be able to join and as some members leave they will not be able to rejoin (until the number goes below 50). <br><br>
 
 **Exp for raid** &rarr; Specifies how much exp the attacker's clan should receive if he succeeds in destroying the enemy village (_=killing the guardian_). <br>
 Exp is used to increase the level of the clan (see below). <br><br>
