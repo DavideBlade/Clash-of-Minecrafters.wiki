@@ -18,6 +18,9 @@ Depending on the level the player has unlocked, the extractors will produce more
 To check own extractors (such as how many resources they contain) can be used the `/extractors` command. To collect resources you can use the `/extractors collect` command. <br>
 When you upgrade an extractor, the resources are automatically collected.
 
+### If it is not recommended, why does the internal schematic format exist?
+Because if someone for some reason can't stand the idea of having WorldEdit installed on their server, they have an alternative available. Although clearly less performant.
+
 ***
 
 # Player data help
