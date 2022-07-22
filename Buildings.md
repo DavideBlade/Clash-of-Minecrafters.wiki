@@ -11,7 +11,8 @@ Except for the island, buildings can generally be upgraded (**/upgrade**) by spe
 
 # File format
 There are two formats for building files: the WorldEdit one (which requires the plugin) and the internal one (which does not require any dependency), which however is not recommended as it does not have some features. <br>
-The WorldEdit format uses `.schematic` files while the internal format uses `.schem` files. Below a short list of the characteristics of the 2 formats. <br>
+The WorldEdit format uses `.schematic` files while the internal format uses `.schem` files. <br>
+Below a short list of the characteristics of the 2 formats. <br>
 
 | Property | WorldEdit | Internal |
 | --- | --- | --- |
