@@ -4,19 +4,23 @@ Every time players join the server they are automatically teleported to the spaw
 
 # Building help
 ### How can I edit the building schematics?
-You can find all the information in the [dedicated section](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Buildings#edit-schematic) on the [buildings page](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Buildings).
+You can find all the information in the [dedicated section](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Buildings#edit-schematic) on the [buildings page](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Buildings). <br><br>
+
 
 ### How can I get the buildings (extractors, archer tower...)?
-With the **/upgrade** command: click on an item in the menu and, if you have enough funds, you can get the selected building which will automatically be placed in the place where you are (you must be on your island).
+With the **/upgrade** command: click on an item in the menu and, if you have enough funds, you can get the selected building which will automatically be placed in the place where you are (you must be on your island). <br><br>
+
 
 ### I can destroy the building. Why?
-Everyone can destroy their buildings as they may be annoying to some players. Obviously, if a building is destroyed, you won't lose anything. (Eg. If I destroy the gold extractor, I will continue to receive gold from the extractor).
+Everyone can destroy their buildings as they may be annoying to some players. Obviously, if a building is destroyed, you won't lose anything. (Eg. If I destroy the gold extractor, I will continue to receive gold from the extractor). <br><br>
+
 
 ### How do the extractors work? How do they produce resources?
 Extractors, from the moment they are purchased in the shop (`/upgrade`), start extracting resources regardless of whether the player is online or not. When the maximum capacity is reached, the extractors will stop. <br>
 Depending on the level the player has unlocked, the extractors will produce more or less, will have more or less capacity to hold resources, etc. These statistics are all configurable (see [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#extractors)). <br>
 To check own extractors (such as how many resources they contain) can be used the `/extractors` command. To collect resources you can use the `/extractors collect` command. <br>
-When you upgrade an extractor, the resources are automatically collected.
+When you upgrade an extractor, the resources are automatically collected. <br><br>
+
 
 ### If it is not recommended, why does the internal schematic format exist?
 Because if someone for some reason can't stand the idea of having WorldEdit installed on their server or wants to run quick tests without installing another plugin, they have an alternative available. Although clearly less performant.
@@ -29,7 +33,8 @@ Player data can be saved on files or on a MySQL database. In any case, each play
 * if you choose to use files, the player will have a specific file (in the `Players` folder) named with his UUID
 * if you choose the MySQL database there will be the `CoM` table which, for each player, will contain a record (row) uniquely identified by the player`s UUID
 
-For more information on UUIDs read the [dedicated explanation](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ/_edit#how-do-uuids-work-and-what-happens-if-a-player-changes-his-name).
+For more information on UUIDs read the [dedicated explanation](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ/_edit#how-do-uuids-work-and-what-happens-if-a-player-changes-his-name). <br><br>
+
 
 ### How do UUIDs work and what happens if a player changes his name?
 The UUIDs are generated in 2 different ways depending on the mode in which the server is running:
@@ -38,7 +43,8 @@ The UUIDs are generated in 2 different ways depending on the mode in which the s
 
 So, in offline-mode, if a player changes name, his progress will be automatically lost. On the other hand, in online-mode, players will not lose their data when their name is changed.
 
-**Note**: if for some reason the server switches from online mode to offline mode or vice versa, the method used to create UUIDs will also change, generating serious inconsistencies!
+**Note**: if for some reason the server switches from online mode to offline mode or vice versa, the method used to create UUIDs will also change, generating serious inconsistencies! <br><br>
+
 
 ### What happens if errors occur with the database?
 There is a diagnostic system that records all errors that occur during normal server operation. These logs provide tools to investigate and resolve anomalies that may occur and eventually restore (manually) player data without loss. <br>
