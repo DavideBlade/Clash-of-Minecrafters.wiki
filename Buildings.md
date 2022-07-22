@@ -16,7 +16,6 @@ Below a short list of the characteristics of the 2 formats. <br>
 
 | Property | WorldEdit | Internal |
 | --- | --- | --- |
-| Recommended | Yes | No |
 | File size | Small | Medium/large |
 | Support for entities (mobs, paintings, item frames...)? | Yes | No |
 | Support for container blocks (e.g., chests, brewing stands...)? | Yes | No |
