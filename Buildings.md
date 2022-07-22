@@ -12,8 +12,9 @@ Except for the island, buildings can generally be upgraded (**/upgrade**) by spe
 # File format
 There are two formats for building files: the WorldEdit one (which requires the plugin) and the internal one (which does not require any dependency), which however is not recommended as it does not have some features. <br>
 The WorldEdit format uses `.schematic` files while the internal format uses `.schem` files. <br>
-Below a short list of the characteristics of the 2 formats. <br>
+To learn how to modify a construction read the related FAQ [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#building-help). <br>
 
+Below a short list of the characteristics of the 2 formats. <br>
 | Property | WorldEdit | Internal |
 | --- | --- | --- |
 | File size | Small | Medium/large |
@@ -21,7 +22,7 @@ Below a short list of the characteristics of the 2 formats. <br>
 | Support for container blocks (chests, brewing stands...)? | Yes | No |
 | Support for signs? | Yes | No |
 
-To learn how to modify a construction read the related FAQ [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#building-help).
+Why does the internal format exist? [Here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#if-it-is-not-recommended-why-does-the-internal-schematic-format-exist) the answer. <br>
 
 # Edit schematic
 Depending on the format used (set in the `config.yml`), there are 2 methods to change the constructions:
