@@ -46,7 +46,7 @@ There is a diagnostic system that records all errors that occur during normal se
 Each error is stored in a dedicated `.txt` file that is located in the main plugin folder and whose name begins with `sqlerror`.
 It will contain the following information:
 1. Date and time when the error occurred (in the format day-month-year)
-2. Target of the query (e.g. UUID: a1793bf6-20d4-48a9-92cd-8182a8d6a236)
+2. Target of the query (e.g. UUID: `a1793bf6-20d4-48a9-92cd-8182a8d6a236`)
 3. The goal/action the query wanted to accomplish (e.g., set gems to 10; get player clan...)
 4. Dump of the target data (e.g. Gems: 10, Gold: 0, Trophies: 20...)
 5. Error details
