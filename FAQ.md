@@ -19,7 +19,7 @@ To check own extractors (such as how many resources they contain) can be used th
 When you upgrade an extractor, the resources are automatically collected.
 
 ### If it is not recommended, why does the internal schematic format exist?
-Because if someone for some reason can't stand the idea of having WorldEdit installed on their server, they have an alternative available. Although clearly less performant.
+Because if someone for some reason can't stand the idea of having WorldEdit installed on their server or wants to run quick tests without installing another plugin, they have an alternative available. Although clearly less performant.
 
 ***
 
