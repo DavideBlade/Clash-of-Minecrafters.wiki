@@ -27,7 +27,6 @@ Each indentation level indicates the permissions that the root inherits. For exa
     - **com.command.take.other** - Gives access to use _/take_ command also for other players.
       - **com.command.take**: gives access to use _/take_ command.
     - **com.command.raid**: gives access to use _/raid_ command.
-    - **com.command.shop**: gives access to use _/shop_ command.
     - **com.command.balance**: gives access to use _/balance_ command.
     - **com.command.upgrade**: gives access to use _/upgrade_ command.
     - **com.command.trophies**: gives access to use _/trophies_ command.
