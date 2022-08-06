@@ -15,7 +15,7 @@ mobGriefing | false
 showDeathMessages | false
 PvP | Disabled
 Difficulty | Easy
-AutoSave | true
+Auto save | true
 
 In the "Islands" world, animal spawn is not allowed (not even through the `/summon` command).
 
