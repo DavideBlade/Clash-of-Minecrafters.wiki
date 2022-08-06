@@ -16,7 +16,8 @@ showDeathMessages | false
 PvP | Disabled
 Difficulty | Easy
 AutoSave | true
-Animal spawn | false
+
+In the "Islands" world, animal spawn is not allowed (not even through the `/summon` command).
 
 # Functionality
 Within their own village players can build and destroy (like on a SkyBlock server) and can place buildings, such as the archer's tower or the extractors, purchased in the shop (**/upgrade**) with gems, gold or elixir. <br>
