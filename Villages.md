@@ -28,3 +28,7 @@ The villages of players with a [clan](https://github.com/DavideBlade/Clash-of-Mi
 Read more about wars, attacks, and guardians [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Wars-and-raids). <br>
 
 Islands are buildings and as such they are stored as schematic. More information on the [dedicated page](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Buildings).
+
+# Anti-grief
+By default, players without permission cannot interact with other players' villages (except during raids). Consequently, they cannot destroy item frames, open chests, fill buckets, remove or place blocks, etc. <br>
+Additionally, to prevent griefing, pistons that interact with blocks are disabled in the world of villages. It is still possible to use them, as long as they do not move any blocks.
