@@ -51,13 +51,14 @@ MySQL:
   Port: 3306
   Username: user
   Password: pass
+  Database: CoM
 # Set to false if plugin doesn't check for new updates.
 Check for update: true
 # Set the starting balance for new players. Set to 0 to not give that currency.
 Starting balance:
   Gold: 45
   Elixir: 45
-  Gems: 6
+  Gems: 5
 # Set the number of players that should be in the cache.
 # The players that are expected to perform the most operations
 # (e.g. the most active players on the server) will be cached.
@@ -273,6 +274,7 @@ ArcherTowers:
 # +------------------------------------------------------+ #
 ############################################################
 # Exp required - is the experience required for bring up the clan to next level.
+# Command - Command executed (by the console) when a clan levels up - OPTIONAL
 Clans:
   1:
     Exp required: 100
@@ -284,6 +286,7 @@ Clans:
     Exp required: 4800
   5:
     Exp required: 10000
+    Command: 'say The clan "%clan" has reached level 5!'
 ```
 </details>
 
@@ -367,6 +370,7 @@ You can build the item you prefer with the wide range of options available, expl
 ### Item
 The material type of the item. Names of materials in Spigot are different from those in Minecraft vanilla! <br>
 Materials lists for each version:
+* [1.19](https://helpch.at/docs/1.19.1/org/bukkit/Material.html)
 * [1.18](https://helpch.at/docs/1.18/org/bukkit/Material.html)
 * [1.17](https://helpch.at/docs/1.17.1/org/bukkit/Material.html)
 * [1.16](https://helpch.at/docs/1.16.5/org/bukkit/Material.html)
@@ -480,4 +484,5 @@ In this part you can define the statistics of each level of the archer's towers.
 # Clan
 This part is responsible for defining the levels for clans and the exp needed to progress. <br>
 
-**Exp required** &rarr; Exp required to progress to the next level. Integers only (no decimals).
+**Exp required** &rarr; Exp required to progress to the next level. Integers only (no decimals). <br>
+**Command** &rarr; Command to be executed by the console when the clan levels up (can used for example to give extra permissions that unlock some features)
