@@ -32,6 +32,8 @@ Raid failure:
   Amount: 5
   Currency: gems
   Trophies lost: 15
+# Seconds after which the raid ends
+Raid timeout: 180
 # Islands' schematic should use WorldEdit?
 Island schematic: false
 # Elixir extractor's schematic should use WorldEdit?
@@ -317,6 +319,9 @@ Every hour starts a war between clans that lasts 60 minutes. During this time, p
 In the villages there will be a guardian who must be killed in order to get the rewards specified here. <br>
 **Raid failure** &rarr; Penalty received by the player who fails to destroy the attacked village. The list of currencies can be found [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies). <br>
 As opposed to the previous setting, here we specify what is to be subtracted from the player if he leaves the server or is killed by the attacking island guardian. <br><br>
+
+
+**Raid timeout** &rarr; Maximum raid time (in seconds) <br><br>
 
 
 **Island schematic** &rarr; Specify which format to use for the island. <br>
