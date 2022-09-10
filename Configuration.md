@@ -180,6 +180,32 @@ Menus:
 
 ############################################################
 # +------------------------------------------------------+ #
+# |                       TOWN HALL                      | #
+# +------------------------------------------------------+ #
+############################################################
+# Price - is the price to buy the upgrade.
+# Currency - is the currency of the price.
+# Command - Command executed (by the console) when a player upgrades the town hall - OPTIONAL
+TownHall:
+  2:
+    Price: 4000
+    Currency: elixir
+    Command: 'say %player''s town hall has reached level 2!'
+  3:
+    Price: 9000
+    Currency: gold
+    Command: 'say %player''s town hall has reached level 3!'
+  4:
+    Price: 16000
+    Currency: elixir
+    Command: 'say %player''s town hall has reached level 4!'
+  5:
+    Price: 25000
+    Currency: gold
+    Command: 'say %player''s town hall has reached level 5!'
+
+############################################################
+# +------------------------------------------------------+ #
 # |                     EXTRACTORS                       | #
 # +------------------------------------------------------+ #
 ############################################################
@@ -246,7 +272,7 @@ Extractors:
 # +------------------------------------------------------+ #
 ############################################################
 # Damage - is the damage (in hearts) of the archer tower.
-# Price - is the price for buy this archer tower.
+# Price - is the price to buy this archer tower.
 # Currency - is the currency of the price.
 ArcherTowers:
   1:
@@ -464,6 +490,15 @@ Command: 'tell %player You bought an apple!'
 # The console executes the command /take and /give
 Command: 'console: take 100 gold %player; console: give %player apple 1'
 ```
+
+***
+
+# Town halls
+In this section you can configure town hall levels. <br>
+
+**Price** &rarr; Price to purchase the upgrade. Integers only (no decimals). <br>
+**Currency** &rarr; Currency of the price ([here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies) the list of currencies). <br>
+**Command** &rarr; Command to be executed by the console when the town hall levels up (can used for example to give extra permissions that unlock some features)
 
 ***
 
