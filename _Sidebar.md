@@ -5,6 +5,7 @@
 * [Configuration](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration)
   * [Global settings](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#global-settings)
   * [Menus](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#menus)
+  * [Town halls](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#town-halls)
   * [Extractors](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#extractors)
   * [Archer towers](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#archer-towers)
   * [Clan](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#clan)
