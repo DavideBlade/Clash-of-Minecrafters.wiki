@@ -28,7 +28,7 @@ Note: a building will be disabled regardless in case of missing or invalid data.
 
 
 ### What happens when a building is disabled?
-Each building acts slightly differently, as shown in the table below.
+Each building acts slightly differently while disabled. The following table summarizes these behaviors.
 Building | Behavior
 ------------ | -------------
 Town hall | Will no longer provide statistics to the island guardian
