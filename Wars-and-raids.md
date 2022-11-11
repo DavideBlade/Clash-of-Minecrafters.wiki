@@ -1,6 +1,6 @@
 Each hour start a clan war which lasts an hour (for check the war's status use the command **/war state**). <br>
 
-During this period, players with a [clan](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Clan) can raid enemy islands (**/raid**). If the raid is won (by killing the island's guardian with 20 hearts), the raider gets a configurable reward (in gold, elixir or gems), EXP for the own clan and some trophies. If it's lost, the raider will lose the trophies and resources. <br>
+During this period, players with a [clan](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Clan) can raid enemy islands (**/raid**). If the raid is won (by killing the island's guardian with different statistics depending on the level of the town hall), the raider gets a configurable reward (in gold, elixir or gems), EXP for the own clan and some trophies. If it's lost, the raider will lose the trophies and resources. <br>
 A raid is lost if the attacker dies for any reason (falling, being killed by an entity, etc.). This leaves freedom to use other plugins.<br>
 For example, it is possible to allow users (perhaps of a certain rank) to use monster spawners to increase the difficulty of raiding their islands. In fact, these spawners will generate hostile entities that will attack the raider. <br>
 
