@@ -23,7 +23,8 @@ When you upgrade an extractor, the resources are automatically collected. <br><b
 
 
 ### How do I disable a building?
-It is very easy: you just delete the relevant section in the `config.yml`. Once the build is disabled, if there is previous data, players will not lose their progress (this allows you to restore them in case you want to) but they will no longer receive any benefits from the buildings. <br><br>
+It is very easy: you just delete the relevant section in the `config.yml`. Once the build is disabled, if there is previous data, players will not lose their progress (this allows you to restore them in case you want to) but they will no longer receive any benefits from the buildings. <br>
+Note: a building will be disabled regardless in case of missing or invalid data.<br><br>
 
 
 ### What happens when a building is disabled?
