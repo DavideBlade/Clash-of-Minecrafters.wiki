@@ -590,7 +590,13 @@ If you want to disable town hall levels, delete this section. In case of misconf
 
 **Price** &rarr; Price to purchase the upgrade. Integers only (no decimals). <br>
 **Currency** &rarr; Currency of the price ([here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies) the list of currencies). <br>
-**Command** &rarr; Command to be executed by the console when the town hall levels up (can used for example to give extra permissions that unlock some features)
+**Command** &rarr; Command to be executed by the console when the town hall levels up (can used for example to give extra permissions that unlock some features). <br>
+**Health** &rarr; Number of hearts of the island guardian. <br>
+**Helmet** &rarr; Material of the island guardian's helmet. <br>
+**Chestplate** &rarr; Material of the island guardian's chestplate. <br>
+**Leggings** &rarr; Material of the island guardian's leggings. <br>
+**Boots** &rarr; Material of the island guardian's boots. <br>
+**Potions** &rarr; List of potions to apply to the island guardian. <br>
 
 ***
 
