@@ -585,7 +585,7 @@ Command: 'console: take 100 gold %player; console: give %player apple 1'
 
 # Town halls
 In this section you can configure town hall levels. <br>
-If you want to disable town hall levels, delete this section. In case of misconfiguration (invalid or missing data) the building will be disabled in any case (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)).<br>
+If you want to disable town hall levels, delete this section. In case of misconfiguration (invalid or missing data) the building will be disabled in any case (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#what-happens-when-a-building-is-disabled)).<br>
 
 
 **Price** &rarr; Price to purchase the upgrade. Integers only (no decimals). <br>
@@ -596,7 +596,7 @@ If you want to disable town hall levels, delete this section. In case of misconf
 
 # Gold extractors
 In this part you can define the statistics of each level of gold extractors. <br>
-If you want to disable extractors, delete this section. In case of misconfiguration (invalid or missing data) the building will be disabled in any case (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)).<br>
+If you want to disable extractors, delete this section. In case of misconfiguration (invalid or missing data) the building will be disabled in any case (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#what-happens-when-a-building-is-disabled)).<br>
 
 **Production** &rarr; This is the hourly production of the extractor. Only integers are allowed (no decimals). <br>
 **Price** &rarr; Price to purchase the extractor. Integers only (no decimals). <br>
@@ -607,7 +607,7 @@ If you want to disable extractors, delete this section. In case of misconfigurat
 
 # Elixir extractors
 In this part you can define the statistics of each level of elixir extractors. <br>
-If you want to disable extractors, delete this section. In case of misconfiguration (invalid or missing data) the building will be disabled in any case (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)).<br>
+If you want to disable extractors, delete this section. In case of misconfiguration (invalid or missing data) the building will be disabled in any case (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#what-happens-when-a-building-is-disabled)).<br>
 
 **Production** &rarr; This is the hourly production of the extractor. Only integers are allowed (no decimals). <br>
 **Price** &rarr; Price to purchase the extractor. Integers only (no decimals). <br>
@@ -618,7 +618,7 @@ If you want to disable extractors, delete this section. In case of misconfigurat
 
 # Archer towers
 In this part you can define the statistics of each level of the archer's towers. <br>
-If you want to disable archer towers, delete this section. In case of misconfiguration (invalid or missing data) the building will be disabled in any case (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)).<br>
+If you want to disable archer towers, delete this section. In case of misconfiguration (invalid or missing data) the building will be disabled in any case (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#what-happens-when-a-building-is-disabled)).<br>
 
 **Damage** &rarr; Damage (in hearts) of the archer's tower. Decimal numbers are allowed. <br>
 **Price** &rarr; Price to buy tower. Integers only (no decimals). <br>
@@ -627,7 +627,7 @@ If you want to disable archer towers, delete this section. In case of misconfigu
 ***
 
 # Clan
-This part is responsible for defining the levels for clans and the exp needed to progress. If you want to disable clan levels, delete this section (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)). <br>
+This part is responsible for defining the levels for clans and the exp needed to progress. If you want to disable clan levels, delete this section. <br>
 
 **Exp required** &rarr; Exp required to progress to the next level. Integers only (no decimals). <br>
 **Command** &rarr; Command to be executed by the console when the clan levels up (can used for example to give extra permissions that unlock some features)
