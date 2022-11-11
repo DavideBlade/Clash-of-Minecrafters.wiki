@@ -592,8 +592,18 @@ In this section you can configure town hall levels. If you want to disable town 
 
 ***
 
-# Extractors
-In this part you can define the statistics of each level of the extractors. It covers both gold and elixir extractors. If you want to disable extractors, delete this section (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)). <br>
+# Gold extractors
+In this part you can define the statistics of each level of gold extractors. If you want to disable extractors, delete this section (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)). <br>
+
+**Production** &rarr; This is the hourly production of the extractor. Only integers are allowed (no decimals). <br>
+**Price** &rarr; Price to purchase the extractor. Integers only (no decimals). <br>
+**Currency** &rarr; Currency of the price ([here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies) the list of currencies). <br>
+**Capacity** &rarr; Maximum capacity of the extractor. Integers only (no decimals).
+
+***
+
+# Elixir extractors
+In this part you can define the statistics of each level of elixir extractors. If you want to disable extractors, delete this section (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)). <br>
 
 **Production** &rarr; This is the hourly production of the extractor. Only integers are allowed (no decimals). <br>
 **Price** &rarr; Price to purchase the extractor. Integers only (no decimals). <br>
