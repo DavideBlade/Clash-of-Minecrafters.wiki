@@ -23,7 +23,7 @@ When you upgrade an extractor, the resources are automatically collected. <br><b
 
 
 ### How do I disable all or some buildings?
-It is very easy: you just delete the relevant section in the `config.yml`. Once the build is disabled players will not lose their progress (this allows you to restore them in case you want to) but it will no longer give them any benefit. <br>
+It is very easy: you just delete the relevant section in the `config.yml`. Once the build is disabled, if there is previous data, players will not lose their progress (this allows you to restore them in case you want to) but it will no longer give them any benefit. <br>
 For example, if you disable elixir extractors, they will no longer produce any resources. If you disable town hall levels, players will no longer be able to upgrade them. <br><br>
 
 
