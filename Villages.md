@@ -21,7 +21,7 @@ In the "Islands" world, animal spawn is not allowed (not even through the `/summ
 
 # Functionality
 Within their own village players can build and destroy (like on a SkyBlock server) and can place buildings, such as the archer's tower or the extractors, purchased in the shop (**/upgrade**) with gems, gold or elixir. <br>
-Each village has a maximum size (based on the expansions specified in the config.yml and the size of the schematic) out of which it is not possible to interact in any way. <br>
+Each village has a maximum size (based on the expansions specified in the `config.yml` and the size of the schematic) out of which it is not possible to interact in any way. <br>
 
 Players can teleport to their own island with the **/island** command and can move the spawn with the **/island setspawn** command. <br>
 
