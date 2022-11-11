@@ -22,6 +22,16 @@ To check own extractors (such as how many resources they contain) can be used th
 When you upgrade an extractor, the resources are automatically collected. <br><br>
 
 
+### How do I disable all or some buildings?
+It is very easy: you just delete the relevant section in the `config.yml`. Once the build is disabled players will not lose their progress (this allows you to restore them in case you want to) but it will no longer give them any benefit. <br>
+For example, if you disable elixir extractors, they will no longer produce any resources. If you disable town hall levels, players will no longer be able to upgrade them. <br><br>
+
+
+### How do I restore a disabled building?
+You just add the settings again (with the values you prefer) in the `config.yml`. Players will automatically get the levels they already had unlocked before the disabling. <br>
+**Warning!** If players have a higher level than currently configured (for example, if there are 5 levels in the `config.yml` but some players unlocked up to level 10 when they existed) they will end up graphically with level 0, even though the old unlocked level will still be stored on the database. This means that they will not get any benefits, and if they proceed to purchase any **/upgrade** they will start over as if they had never unlocked any upgrades. If they do not make any purchases, however, the old level will remain stored in the database. So, if all levels are ever restored in multiple steps (first up to 5 and then up to 10), players who did not purchase any upgrades via **/upgrade** will eventually get their old level back. <br><br>
+
+
 ### If it is not recommended, why does the internal schematic format exist?
 Because if someone for some reason can't stand the idea of having WorldEdit installed on their server or wants to run quick tests without installing another plugin, they have an alternative available. Although clearly less performant.
 
