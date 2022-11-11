@@ -596,8 +596,7 @@ If you want to disable town hall levels, delete this section. In case of misconf
 **Chestplate** &rarr; Material of the island guardian's chestplate (see [above](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#item) for materials info). <br>
 **Leggings** &rarr; Material of the island guardian's leggings (see [above](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#item) for materials info). <br>
 **Boots** &rarr; Material of the island guardian's boots (see [above](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#item) for materials info). <br>
-**Potions** &rarr; List of potions to apply to the island guardian. <br>
-Potions lists for each version:
+**Potions** &rarr; List of potions to apply to the island guardian. Potions lists for each version:
 * [1.19](https://helpch.at/docs/1.19.1/org/bukkit/potion/PotionEffectType.html)
 * [1.18](https://helpch.at/docs/1.18/org/bukkit/potion/PotionEffectType.html)
 * [1.17](https://helpch.at/docs/1.17.1/org/bukkit/potion/PotionEffectType.html)
