@@ -183,38 +183,64 @@ Menus:
 # |                       TOWN HALL                      | #
 # +------------------------------------------------------+ #
 ############################################################
+# If you want to disable town hall levels, delete this section.
 # Price - is the price to buy the upgrade.
 # Currency - is the currency of the price.
 # Command - Command executed (by the console) when a player upgrades the town hall - OPTIONAL
-TownHall:
+# Guardian - Statistics of the guardian which defends the village under attack - OPTIONAL
+# Health - Number of hearts (for comparison: one player has 10) - OPTIONAL
+# Equipment - Material of the 4 armor pieces (Helmet, Chestplate, Leggings, Boots) - OPTIONAL
+# Potions - List of guardian effects - OPTIONAL
+Town halls:
   2:
     Price: 4000
     Currency: elixir
     Command: 'say %player''s town hall has reached level 2!'
+    Guardian:
+      Health: 15
   3:
     Price: 9000
     Currency: gold
     Command: 'say %player''s town hall has reached level 3!'
+    Guardian:
+      Health: 20
   4:
     Price: 16000
     Currency: elixir
     Command: 'say %player''s town hall has reached level 4!'
+    Guardian:
+      Health: 20
+      Equipment:
+        Helmet: LEATHER_HELMET
+        Chestplate: LEATHER_CHESTPLATE
+        Leggings: LEATHER_LEGGINGS
+        Boots: LEATHER_BOOTS
   5:
     Price: 25000
     Currency: gold
     Command: 'say %player''s town hall has reached level 5!'
+    Guardian:
+      Health: 20
+      Equipment:
+        Helmet: IRON_HELMET
+        Chestplate: IRON_CHESTPLATE
+        Leggings: IRON_LEGGINGS
+        Boots: IRON_BOOTS
+      Potions:
+        - Speed
+        - Regeneration
 
 ############################################################
 # +------------------------------------------------------+ #
-# |                     EXTRACTORS                       | #
+# |                    GOLD EXTRACTOR                    | #
 # +------------------------------------------------------+ #
 ############################################################
-# Configuration covering both elixir and gold extractors.
+# If you want to disable gold extractors, delete this section.
 # Production - is the hourly production of the extractor
 # Price - is the price to buy the extractor.
 # Currency - is the currency of the price.
 # Capacity - is the maximum capacity of the extractor.
-Extractors:
+Gold extractors:
   1:
     Production: 12
     Price: 10
@@ -268,13 +294,76 @@ Extractors:
 
 ############################################################
 # +------------------------------------------------------+ #
-# |                     ARCHER TOWERS                    | #
+# |                   ELIXIR EXTRACTOR                   | #
 # +------------------------------------------------------+ #
 ############################################################
+# If you want to disable elixir extractors, delete this section.
+# Production - is the hourly production of the extractor
+# Price - is the price to buy the extractor.
+# Currency - is the currency of the price.
+# Capacity - is the maximum capacity of the extractor.
+Elixir extractors:
+  1:
+    Production: 12
+    Price: 10
+    Currency: gems
+    Capacity: 576
+  2:
+    Production: 20
+    Price: 30
+    Currency: gems
+    Capacity: 960
+  3:
+    Production: 43
+    Price: 80
+    Currency: gems
+    Capacity: 2064
+  4:
+    Production: 60
+    Price: 150
+    Currency: gems
+    Capacity: 2880
+  5:
+    Production: 100
+    Price: 235
+    Currency: gems
+    Capacity: 4800
+  6:
+    Production: 202
+    Price: 650
+    Currency: gems
+    Capacity: 9696
+  7:
+    Production: 300
+    Price: 1000
+    Currency: gems
+    Capacity: 14400
+  8:
+    Production: 470
+    Price: 2000
+    Currency: gems
+    Capacity: 22560
+  9:
+    Production: 750
+    Price: 2650
+    Currency: gems
+    Capacity: 36000
+  10:
+    Production: 1000
+    Price: 4000
+    Currency: gems
+    Capacity: 48000
+
+############################################################
+# +------------------------------------------------------+ #
+# |                     ARCHER TOWER                     | #
+# +------------------------------------------------------+ #
+############################################################
+# If you want to disable archer towers, delete this section.
 # Damage - is the damage (in hearts) of the archer tower.
 # Price - is the price to buy this archer tower.
 # Currency - is the currency of the price.
-ArcherTowers:
+Archer towers:
   1:
     Damage: 0.5
     Price: 20
@@ -301,6 +390,7 @@ ArcherTowers:
 # |                         CLAN                         | #
 # +------------------------------------------------------+ #
 ############################################################
+# If you want to disable clan levels, delete this section.
 # Exp required - is the experience required for bring up the clan to next level.
 # Command - Command executed (by the console) when a clan levels up - OPTIONAL
 Clans:
