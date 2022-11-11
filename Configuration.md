@@ -584,7 +584,9 @@ Command: 'console: take 100 gold %player; console: give %player apple 1'
 ***
 
 # Town halls
-In this section you can configure town hall levels. If you want to disable town hall levels, delete this section (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)).<br>
+In this section you can configure town hall levels. <br>
+If you want to disable town hall levels, delete this section. In case of misconfiguration (invalid or missing data) the building will be disabled in any case (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)).<br>
+
 
 **Price** &rarr; Price to purchase the upgrade. Integers only (no decimals). <br>
 **Currency** &rarr; Currency of the price ([here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies) the list of currencies). <br>
@@ -593,7 +595,8 @@ In this section you can configure town hall levels. If you want to disable town 
 ***
 
 # Gold extractors
-In this part you can define the statistics of each level of gold extractors. If you want to disable extractors, delete this section (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)). <br>
+In this part you can define the statistics of each level of gold extractors. <br>
+If you want to disable extractors, delete this section. In case of misconfiguration (invalid or missing data) the building will be disabled in any case (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)).<br>
 
 **Production** &rarr; This is the hourly production of the extractor. Only integers are allowed (no decimals). <br>
 **Price** &rarr; Price to purchase the extractor. Integers only (no decimals). <br>
@@ -603,7 +606,8 @@ In this part you can define the statistics of each level of gold extractors. If 
 ***
 
 # Elixir extractors
-In this part you can define the statistics of each level of elixir extractors. If you want to disable extractors, delete this section (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)). <br>
+In this part you can define the statistics of each level of elixir extractors. <br>
+If you want to disable extractors, delete this section. In case of misconfiguration (invalid or missing data) the building will be disabled in any case (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)).<br>
 
 **Production** &rarr; This is the hourly production of the extractor. Only integers are allowed (no decimals). <br>
 **Price** &rarr; Price to purchase the extractor. Integers only (no decimals). <br>
@@ -613,7 +617,8 @@ In this part you can define the statistics of each level of elixir extractors. I
 ***
 
 # Archer towers
-In this part you can define the statistics of each level of the archer's towers. If you want to disable archer towers, delete this section (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)).<br>
+In this part you can define the statistics of each level of the archer's towers. <br>
+If you want to disable archer towers, delete this section. In case of misconfiguration (invalid or missing data) the building will be disabled in any case (read more [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-all-or-some-buildings)).<br>
 
 **Damage** &rarr; Damage (in hearts) of the archer's tower. Decimal numbers are allowed. <br>
 **Price** &rarr; Price to buy tower. Integers only (no decimals). <br>
