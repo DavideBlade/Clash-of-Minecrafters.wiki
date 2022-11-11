@@ -22,9 +22,19 @@ To check own extractors (such as how many resources they contain) can be used th
 When you upgrade an extractor, the resources are automatically collected. <br><br>
 
 
-### How do I disable all or some buildings?
-It is very easy: you just delete the relevant section in the `config.yml`. Once the build is disabled, if there is previous data, players will not lose their progress (this allows you to restore them in case you want to) but it will no longer give them any benefit. <br>
-For example, if you disable elixir extractors, they will no longer produce any resources. If you disable town hall levels, players will no longer be able to upgrade them. <br><br>
+### How do I disable a building?
+It is very easy: you just delete the relevant section in the `config.yml`. Once the build is disabled, if there is previous data, players will not lose their progress (this allows you to restore them in case you want to) but they will no longer receive any benefits from the buildings. <br><br>
+
+
+### What happens when a building is disabled?
+Each building acts slightly differently, as shown in the table below.
+Building | Behavior
+------------ | -------------
+Town hall | Will no longer provide statistics to the island guardian
+Elixir & gold extractor | They will stop producing resources
+Archer tower | Will no longer be operating (will not be activated during raids)
+
+For any building, upgrade functionality will be blocked: the **/upgrade** menu will not show the relevant item to upgrade them. If all buildings become disabled, the **/upgrade** command will not open any upgrade menu. <br><br>
 
 
 ### How do I restore a disabled building?
