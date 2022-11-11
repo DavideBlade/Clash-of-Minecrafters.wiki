@@ -8,7 +8,7 @@ There are currently 4 constructions:
 - Gold extractor
 
 Except for the island, buildings can generally be upgraded (**/upgrade**) by spending in-game currencies. Each level will give better statistics, configurable in `config.yml` (read the [dedicated page](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration)). <br>
-If, in the `config.yml`, the building section is deleted, the related item for upgrading in the **/upgrade** menu will not be shown. If all builds are disabled, the **/upgrade** command will not open any menus.
+**Note**: if, in the `config.yml`, the building section is deleted, the related item for upgrading in the **/upgrade** menu will not be shown. If all builds are disabled, the **/upgrade** command will not open any menus.
 
 # File format
 There are two formats for building files: the WorldEdit one (which requires the plugin) and the internal one (which does not require any dependency), which however is not recommended as it does not have some features. <br>
