@@ -24,7 +24,7 @@ When you upgrade an extractor, the resources are automatically collected. <br><b
 
 ### How do I disable a building?
 It is very easy: you just delete the relevant section in the `config.yml`. Once the build is disabled, if there is previous data, players will not lose their progress (this allows you to restore them in case you want to) but they will no longer receive any benefits from the buildings. <br>
-Note: a building will be disabled regardless in case of missing or invalid data. To fix the problem you just need to correct the error. No data will be lost.<br><br>
+Note: a building will be disabled regardless in case of missing or invalid data. To fix the problem you just need to correct the error. No data will be lost. The only downside is that until the error is resolved some features are not operational (see [this table](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#what-happens-when-a-building-is-disabled)).<br><br>
 
 
 ### What happens when a building is disabled?
