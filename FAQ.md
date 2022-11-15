@@ -1,6 +1,6 @@
 # General help
 ### What happens when a player joins the server?
-Every time players join the server they are automatically teleported to the spawn set in the config. At spawn you could for example provide information about game play and main commands. This can be done by using informative signs or by placing NPCs that perform certain actions when clicked (for this an external plugin is needed: CoM does not provide this functionality at the moment).
+Every time players join the server they are automatically teleported to the spawn point set in the `config.yml` (if enabled). At spawn you could for example provide information about game play and main commands. This can be done by using informative signs or by placing NPCs that perform certain actions when clicked (for this an external plugin is needed: CoM does not provide this functionality at the moment).
 
 # Building help
 ### How can I edit the building schematics?
