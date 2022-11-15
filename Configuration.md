@@ -427,7 +427,7 @@ If, for example, the island is 10x10 and the number of expansions is 10 (north, 
 _Note_: maximum expansions are 120. <br>
 ![Island expansions diagram](https://i.imgur.com/ypBmXor.png) <br><br>
 
-**Default spawn** &rarr; Spawn where all players are teleported when they join the server. Format: `<worlds name>, <x>, <y>, <z>`. <br><br>
+**Default spawn** &rarr; Spawn where all players are teleported when they join the server (can be disabled) or when a raid ends. Format: `<worlds name>, <x>, <y>, <z>`. <br><br>
 
 
 **Raid rewards** &rarr; Rewards received by the player who destroys the attacked village. The list of currencies can be found [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies). <br>
