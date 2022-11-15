@@ -23,8 +23,8 @@ When you upgrade an extractor, the resources are automatically collected. <br><b
 
 
 ### How do I disable a building?
-It is very easy: you just delete the relevant section in the `config.yml`. Once the build is disabled, if there is previous data, players will not lose their progress (this allows you to restore them in case you want to) but they will no longer receive any benefits from the buildings. <br>
-Note: a building will be disabled regardless in case of missing or invalid data. To fix the problem you just need to correct the error. No data will be lost. The only downside is that until the error is resolved some features are not operational (see [this table](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#what-happens-when-a-building-is-disabled)).<br><br>
+It is very simple: just delete the corresponding section in `config.yml`. Once the building is disabled, if there is previous data, players will not lose their progress (this allows them to restore it if needed) but they will no longer receive any benefits from the buildings. Look at [this table](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#what-happens-when-a-building-is-disabled) to learn in detail what happens when a building is disabled. <br>
+**Note**: in case of missing or invalid data, the loading of a building's levels will stop at that level. To fix the problem, simply correct the error. No data will be lost. The only inconvenience is that until the error is fixed, players will not receive benefits (as summarized in [this table](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#what-happens-when-a-building-is-disabled)) if the level they have unlocked is greater than or equal to the level containing the problems.<br><br>
 
 
 ### What happens when a building is disabled?
@@ -35,7 +35,7 @@ Town hall | Will no longer provide statistics to the island guardian
 Elixir & gold extractor | They will stop producing resources
 Archer tower | Will no longer be operating (will not be activated during raids)
 
-For any building, upgrade functionality will be blocked: the **/upgrade** menu will not show the relevant item to upgrade them. If all buildings become disabled, the **/upgrade** command will not open any upgrade menu. <br><br>
+For any type of building, upgrade functionality will be blocked: the **/upgrade** menu will not show the relevant item to upgrade them. If all building types become disabled, the **/upgrade** command will not open any upgrade menu. <br><br>
 
 
 ### How do I restore a disabled building?
