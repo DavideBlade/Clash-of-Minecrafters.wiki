@@ -37,14 +37,6 @@ Raid failure:
   Trophies lost: 15
 # Seconds after which the raid ends
 Raid timeout: 180
-# Islands' schematic should use WorldEdit?
-Island schematic: false
-# Elixir extractor's schematic should use WorldEdit?
-Elixir extractor schematic: false
-# Gold extractor's schematic should use WorldEdit?
-Gold extractor schematic: false
-# Archers tower's schematic should use WorldEdit?
-Archer schematic: false
 # How many players can stay in a clan?
 Max players per clan: 15
 # How many exp must receive the attacker's clan if raid has been successful?
@@ -441,16 +433,6 @@ As opposed to the previous setting, here we specify what is to be subtracted fro
 
 
 **Raid timeout** &rarr; Maximum raid time (in seconds) <br><br>
-
-
-**Island schematic** &rarr; Specify which format to use for the island. <br>
-**Elixir extractor schematic** &rarr; Specify which format to use for the elixir extractor. <br>
-**Gold extractor schematic** &rarr; Specify which format to use for the gold extractor. <br>
-**Archer schematic** &rarr; Specify which format to use for the archer tower. <br>
-> Each construction has two versions: an 'internal' one (`.schem` file) and one relating to WorldEdit (`.schematic` file). <br>
-> If you wish to use the "internal" version, this value must be set to false, otherwise to true. <br>
-> It is highly recommended to use the WorldEdit version (which requires the plugin), as it has more features. <br>
-<br>
 
 
 **Max players per clan** &rarr; Specifies the maximum number of players a clan can contain. <br>
