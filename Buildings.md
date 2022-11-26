@@ -8,7 +8,8 @@ There are currently 5 constructions:
 - Gold extractor
 - Town Hall
 
-Except for the village, buildings can generally be upgraded (**/upgrade**) by spending in-game currencies. Each level will give better statistics, configurable in `config.yml` (read the [dedicated page](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration)). You can disable each building at will (read [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-a-building)).
+Except for the village, buildings can generally be upgraded (**/upgrade**) by spending in-game currencies. Each level will give better statistics, configurable in `config.yml` (read the [dedicated page](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration)). You can disable each building at will (read [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#how-do-i-disable-a-building)). <br>
+The town hall is not represented by a building but only by the village itself.
 
 # File format
 The format of the building files must be one supported by WorldEdit, which will take care of reading and pasting the schematics. The buildings file must have a `.schematic` extension. <br>
