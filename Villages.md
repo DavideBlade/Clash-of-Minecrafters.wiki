@@ -1,7 +1,7 @@
-The players' villages (created with the **/island** command) are represented by islands generated in the "Islands" world. <br>
+The players' villages (created with the **/island** command) are represented by islands generated in the "Villages" world. <br>
 
 # World of islands
-The "Islands" world is an empty, automatically generated world that does not need any world manager. <br>
+The "Villages" world is an empty, automatically generated world that does not need any world manager. <br>
 The players' villages are placed all over the world from `x = z = 30,000,000` to `x = z = -30,000,000`. Between villages there is a fixed distance of 256 blocks where nothing can be built (unless you have permission). <br>
 For better fairness among players, only `plains` biome will exist in this world. <br>
 
@@ -17,7 +17,7 @@ PvP | Disabled
 Difficulty | Easy
 Auto save | true
 
-In the "Islands" world, animal spawn is not allowed (not even through the `/summon` command).
+In the "Villages" world, animal spawn is not allowed (not even through the `/summon` command).
 
 # Functionality
 Within their own village players can build and destroy (like on a SkyBlock server) and can place buildings, such as the archer's tower or the extractors, purchased in the shop (**/upgrade**) with gems, gold or elixir. <br>
