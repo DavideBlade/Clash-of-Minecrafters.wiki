@@ -73,16 +73,6 @@ Check how many trophies you have.
 
 ***
 
-### `/schem save <x1> <y1> <z1> <x2> <y2> <z2> <schematic name>`
-Save a schematic between specified blocks.
-
-***
-
-### `/schem list`
-List all available schematics.
-
-***
-
 ### `/extractors`
 Show details (level, capacity, resources they produced...) of your own extractors.
 
