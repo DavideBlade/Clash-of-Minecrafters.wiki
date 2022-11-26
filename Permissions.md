@@ -17,9 +17,6 @@ Each indentation level indicates the permissions that the root inherits. For exa
       - **com.command.island.setspawn**: gives access to use _/island setspawn_ command.
     - **com.commands.war.*** - Gives access to all _/war_ commands.
       - **com.command.war.state**: gives access to use _/war state_ command.
-    - **com.commands.schem.*** - Gives access to use all _/schem_ commands.
-      - **com.command.schem.save**: gives access to use _/schem save_ command.
-      - **com.command.schem.list**: gives access to use _/schem list_ command.
     - **com.command.open.other** - Gives access to use _/open_ command also for other players.
       - **com.command.open**: gives access to use _/open_ command.
     - **com.command.add.other** - Gives access to use _/add_ command also for other players.
