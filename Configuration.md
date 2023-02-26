@@ -421,13 +421,6 @@ it | Italian
 Depending on the language chosen, a file containing the translated messages will automatically be created. Changing locale does not cause the loss of any edited translation as each language has a separate file. <br>
 Example: you start the server with the English language and then change the message file. If you switch to the Italian language, the English message file (`messages_en.yml`) will remain untouched and the file `messages_it.yml` containing the already translated messages will be created. <br><br>
 
-**Max expansions** &rarr; Number of expansions (in all directions) for villages. <br>
-Each player owns a village, represented by an island (created with the command **/island**). Within the limits of the island the player can build whatever he wants and place buildings (extractors, defence towers...). <br>
-These limits are determined by the size of the island (how big the schematic is) and the number of expansions (16 blocks long). <br>
-If, for example, the island is 10x10 and the number of expansions is 10 (north, south, east and west), the player can build on a total area of 108900 blocks (square of side 10+((16*10)*2) blocks). <br>
-_Note_: maximum expansions are 120. <br>
-![Island expansions diagram](https://i.imgur.com/ypBmXor.png) <br><br>
-
 **Default spawn** &rarr; Spawn where all players are teleported when they join the server (can be disabled) or when a raid ends. Format: `<worlds name>, <x>, <y>, <z>`. <br><br>
 
 
@@ -462,6 +455,18 @@ If this setting is set to false, this check will not be performed. <br><br>
 
 **Max player cache** &rarr; Number of players that should be in the cache. <br>
 The players that are expected to perform the most operations (e.g. the most active players on the server) will be cached. The larger this number is, the higher memory consumption will be as well as the faster the response speed of operations (e.g. searching for player data). <br>
+
+***
+
+# Villages
+In this section you can change settings related to player villages. <br>
+
+**Max expansions** &rarr; Number of expansions (in all directions) for villages. <br>
+Each player owns a village, represented by an island (created with the command **/island**). Within the limits of the island the player can build whatever he wants and place buildings (extractors, defence towers...). <br>
+These limits are determined by the size of the island (how big the schematic is) and the number of expansions (16 blocks long). <br>
+If, for example, the island is 10x10 and the number of expansions is 10 (north, south, east and west), the player can build on a total area of 108900 blocks (square of side 10+((16*10)*2) blocks). <br>
+_Note_: maximum expansions are 120. <br>
+![Island expansions diagram](https://i.imgur.com/ypBmXor.png) <br><br>
 
 ***
 
