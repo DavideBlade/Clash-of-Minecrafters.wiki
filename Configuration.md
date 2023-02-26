@@ -16,8 +16,6 @@ If you want to see the full default configuration, click the spoiler below.
 
 # Language of messages. Only "en" and "it" allowed.
 Locale: en
-# Number of expansions (in all directions) for villages.
-Max expansions: 8
 # Set the spawn point. It will be used on player join and for other events (for example, at the end of a raid).
 # Set "On join" to false to disable teleportation (only) when the player joins the server.
 Default spawn:
@@ -60,6 +58,14 @@ Starting balance:
 # The players that are expected to perform the most operations
 # (e.g. the most active players on the server) will be cached.
 Max player cache: 1500
+
+############################################################
+# +------------------------------------------------------+ #
+# |                   VILLAGE SETTINGS                   | #
+# +------------------------------------------------------+ #
+############################################################
+# Number of expansions (in all directions) for villages.
+Max expansions: 8
 
 ############################################################
 # +------------------------------------------------------+ #
