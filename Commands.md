@@ -58,8 +58,8 @@ Open the searched menu. If the player is also specified, the menu is shown to th
 
 ***
 
-### `/upgrade`
-Open the menu with buildings' upgrades.
+### `/upgrade [building]`
+Open the menu with building upgrades or upgrade the specified building.
 
 ***
 
