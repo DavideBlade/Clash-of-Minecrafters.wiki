@@ -471,7 +471,8 @@ _Note_: maximum expansions are 120. <br>
 ***
 
 # Menus
-Menus can be used as general menus, e.g. server navigation menus (items that teleport to the island, spawn...) or as shops for items.
+Menus can be used as general menus, e.g. server navigation menus (items that teleport to the island, spawn...) or as shops for items. <br>
+Naturally, you can use any other dedicated plugin of your choice (e.g., [ChestCommands](https://dev.bukkit.org/projects/chest-commands)).
 ### Settings
 * **Row**: number of menu lines, between 1 and 6 inclusive
 * **Title**: title of the menu (use `&` for colors)
