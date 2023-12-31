@@ -3,10 +3,10 @@ By default, all permissions are given only to operators (`/op`). Therefore, if p
 Each indentation level indicates the permissions that the root inherits. For example, `com.commands.*` provides all permissions found indented one more level (thus all those beginning with `com.command.`).
 - **com.*** - Gives access to all Clash of Minecrafters' permissions.
   - **com.island.*** - Gives access to build, drop, pick-up and interact with items in all islands.
-    - **com.island.build**: gives access to build on island's world.
-    - **com.island.drop**: gives access to drop items on island's world.
-    - **com.island.pickup**: gives access to pick-up items on island's world.
-    - **com.island.interact**: gives access to interact with items and entities on island's world.
+    - **com.island.build**: gives access to build in the world of villages.
+    - **com.island.drop**: allows dropping items even outside one's village.
+    - **com.island.pickup**: allows collecting items in others' villages.
+    - **com.island.interact**: allows interaction with items and entities in others' villages.
   - **com.commands.*** - Gives access to all Clash of Minecrafters' commands.
     - **com.commands.clan.*** - Gives access to all _/clan_ commands.
       - **com.command.clan.join**: gives access to use _/clan join_ command.
