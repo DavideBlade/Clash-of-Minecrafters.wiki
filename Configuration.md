@@ -487,7 +487,8 @@ You can build the item you prefer with the wide range of options available, expl
 ### Item
 The material type of the item. Names of materials in Spigot are different from those in Minecraft vanilla! <br>
 Materials lists for each version:
-* [1.19](https://helpch.at/docs/1.19.1/org/bukkit/Material.html)
+* [1.20](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+* [1.19](https://helpch.at/docs/1.19.3/org/bukkit/Material.html)
 * [1.18](https://helpch.at/docs/1.18/org/bukkit/Material.html)
 * [1.17](https://helpch.at/docs/1.17.1/org/bukkit/Material.html)
 * [1.16](https://helpch.at/docs/1.16.5/org/bukkit/Material.html)
@@ -593,7 +594,8 @@ If you want to disable town hall levels, delete this section. In case of misconf
 **Leggings** &rarr; Material of the island guardian's leggings (see [above](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#item) for materials info). <br>
 **Boots** &rarr; Material of the island guardian's boots (see [above](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#item) for materials info). <br>
 **Potions** &rarr; List of potions to apply to the island guardian. Potions lists for each version:
-* [1.19](https://helpch.at/docs/1.19.1/org/bukkit/potion/PotionEffectType.html)
+* [1.20](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
+* [1.19](https://helpch.at/docs/1.19.3/org/bukkit/potion/PotionEffectType.html)
 * [1.18](https://helpch.at/docs/1.18/org/bukkit/potion/PotionEffectType.html)
 * [1.17](https://helpch.at/docs/1.17.1/org/bukkit/potion/PotionEffectType.html)
 * [1.16](https://helpch.at/docs/1.16.5/org/bukkit/potion/PotionEffectType.html)
