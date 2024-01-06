@@ -36,7 +36,7 @@ For any type of building, upgrade functionality will be blocked: the **/upgrade*
 
 ### How do I restore a disabled building?
 You just add the settings again (with the values you prefer) in the `config.yml`. Players will automatically get the levels they already had unlocked before the disabling. <br>
-Additional information can be found under the question "[What happens if I reduce the levels of a building?](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#what-happens-if-i-reduce-the-levels-of-a-building)" <br><br>
+Additional information can be found under the question "[What happens if I reduce the levels of a building?](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#what-happens-if-i-reduce-the-levels-of-a-building)". <br><br>
 
 
 ### What happens if I reduce the levels of a building?
