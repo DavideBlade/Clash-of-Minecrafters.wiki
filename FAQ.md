@@ -36,7 +36,12 @@ For any type of building, upgrade functionality will be blocked: the **/upgrade*
 
 ### How do I restore a disabled building?
 You just add the settings again (with the values you prefer) in the `config.yml`. Players will automatically get the levels they already had unlocked before the disabling. <br>
-**Warning!** If players have a higher level than currently configured (for example, if there are 5 levels in the `config.yml` but some players unlocked up to level 10 when they existed) they will end up graphically with level 0, even though the old unlocked level will still be stored on the database. This means that they will not get any benefits, and if they proceed to purchase any **/upgrade** they will start over as if they had never unlocked any upgrades. If they do not make any purchases, however, the old level will remain stored in the database. So, if all levels are ever restored in multiple steps (first up to 5 and then up to 10), players who did not purchase any upgrades via **/upgrade** will eventually get their old level back. <br><br>
+Additional information can be found under the question "[What happens if I reduce the levels of a building?](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/FAQ#what-happens-if-i-reduce-the-levels-of-a-building)" <br><br>
+
+
+### What happens if I reduce the levels of a building?
+Players with a higher level than currently configured (e.g., if the levels in `config.yml` are reduced to 5 but some players unlocked up to level 10 when they existed) will graphically see, in the **/upgrade** menu, the current maximum level (5) and the statistics (e.g., production for extractors) used will be those of the currently configured maximum level (5), although the old level unlocked by the players will remain stored in the database.
+If, later, the levels are restored (in the example, the original 10), the players will regain their old level. <br><br>
 
 ***
 
