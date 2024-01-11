@@ -25,7 +25,7 @@ The maximum size of each village is based on the expansions specified in `config
 
 Players can teleport to their own village with the **/island** command and can move the spawn with the **/island setspawn** command. <br>
 
-The villages of players with a [clan](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Clan) can be attacked during the clan war. When this happens, a guardian is spawned at the island spawn, and if the attacked player has purchased an archer tower, an archer is spawned above the tower; they will defend the village from the enemy player. <br>
+The villages of players with a [clan](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Clan) can be attacked during the clan war. When this happens, a guardian is spawned at the island spawn, and if the attacked player has purchased an archer's tower, an archer is spawned in the position set by the player; they will defend the village from the enemy player. <br>
 Read more about wars, attacks, and guardians [here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Wars-and-raids). <br>
 
 Villages are buildings and as such they are stored as schematic. More information on the [dedicated page](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Buildings).
