@@ -3,9 +3,10 @@ _Installing Clash of Minecrafters is no different from any other plugin. If you 
 1. Download the plugin from [Spigot](https://www.spigotmc.org/resources/31180/).
 2. Put the downloaded .jar in the `/plugins` folder.
 3. Install [WorldEdit](https://dev.bukkit.org/projects/worldedit): it will be used to handle schematics.
-4. (Optional) Install [AsyncWorldEdit](https://www.spigotmc.org/resources/327/) to paste schematic asynchronously.
-4. Start your server and check the configuration file (`/plugins/CoM/config.yml`).
-5. Enjoy the plugin!
+4. Install [Citizens](https://www.spigotmc.org/resources/citizens.13811/): manages the troops of the buildings.
+5. (Optional) Install [AsyncWorldEdit](https://www.spigotmc.org/resources/327/) to paste schematic asynchronously.
+6. Start your server and check the configuration file (`/plugins/CoM/config.yml`).
+7. Enjoy the plugin!
 <br>
 
 **For any problems feel free to contact me.**
