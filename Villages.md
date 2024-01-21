@@ -12,6 +12,7 @@ doDaylightCycle | true
 doMobSpawning | false
 keepInventory | false
 mobGriefing | false
+doMobLoot | false
 showDeathMessages | false
 PvP | Disabled
 Difficulty | Easy
