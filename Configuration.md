@@ -190,46 +190,30 @@ Menus:
 # Command - Command executed (by the console) when a player upgrades the town hall - OPTIONAL
 # Guardian - Statistics of the guardian which defends the village under attack - OPTIONAL
 # Health - Number of hearts (for comparison: one player has 10) - OPTIONAL
-# Equipment - Material of the 4 armor pieces (Helmet, Chestplate, Leggings, Boots) - OPTIONAL
-# Potions - List of guardian effects - OPTIONAL
 Town halls:
   1:
     Price: 4000
     Currency: elixir
-    Command: 'say %player''s town hall has reached level 2!'
     Guardian:
       Health: 15
   2:
     Price: 9000
     Currency: gold
-    Command: 'say %player''s town hall has reached level 3!'
+    Command: 'say %player''s town hall has reached level 2!'
     Guardian:
       Health: 20
   3:
     Price: 16000
     Currency: elixir
-    Command: 'say %player''s town hall has reached level 4!'
+    Command: 'say %player''s town hall has reached level 3!'
     Guardian:
       Health: 20
-      Equipment:
-        Helmet: LEATHER_HELMET
-        Chestplate: LEATHER_CHESTPLATE
-        Leggings: LEATHER_LEGGINGS
-        Boots: LEATHER_BOOTS
   4:
     Price: 25000
     Currency: gold
-    Command: 'say %player''s town hall has reached level 5!'
+    Command: 'say %player''s town hall has reached level 4!'
     Guardian:
       Health: 20
-      Equipment:
-        Helmet: IRON_HELMET
-        Chestplate: IRON_CHESTPLATE
-        Leggings: IRON_LEGGINGS
-        Boots: IRON_BOOTS
-      Potions:
-        - Speed
-        - Regeneration
 
 ############################################################
 # +------------------------------------------------------+ #
@@ -588,19 +572,7 @@ If you want to disable town hall levels, delete this section. In case of misconf
 **Price** &rarr; Price to purchase the upgrade. Integers only (no decimals). <br>
 **Currency** &rarr; Currency of the price ([here](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Currencies) the list of currencies). <br>
 **Command** &rarr; Command to be executed by the console when the town hall levels up (can used for example to give extra permissions that unlock some features). <br>
-**Health** &rarr; Number of hearts of the island guardian. <br>
-**Helmet** &rarr; Material of the island guardian's helmet (see [above](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#item) for materials info). <br>
-**Chestplate** &rarr; Material of the island guardian's chestplate (see [above](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#item) for materials info). <br>
-**Leggings** &rarr; Material of the island guardian's leggings (see [above](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#item) for materials info). <br>
-**Boots** &rarr; Material of the island guardian's boots (see [above](https://github.com/DavideBlade/Clash-of-Minecrafters/wiki/Configuration#item) for materials info). <br>
-**Potions** &rarr; List of potions to apply to the island guardian. Potions lists for each version:
-* [1.20](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
-* [1.19](https://helpch.at/docs/1.19.3/org/bukkit/potion/PotionEffectType.html)
-* [1.18](https://helpch.at/docs/1.18/org/bukkit/potion/PotionEffectType.html)
-* [1.17](https://helpch.at/docs/1.17.1/org/bukkit/potion/PotionEffectType.html)
-* [1.16](https://helpch.at/docs/1.16.5/org/bukkit/potion/PotionEffectType.html)
-* [1.15](https://helpch.at/docs/1.15.2/org/bukkit/potion/PotionEffectType.html)
-* [1.14](https://helpch.at/docs/1.14.4/org/bukkit/potion/PotionEffectType.html)
+**Health** &rarr; Number of hearts of the island guardian.
 
 ***
 
