@@ -14,8 +14,7 @@ keepInventory | false
 mobGriefing | false
 doMobLoot | false
 showDeathMessages | false
-PvP | Disabled
-Difficulty | Easy
+Difficulty | Peaceful
 Auto save | true
 
 In the "Villages" world, animal spawn is not allowed (not even through the `/summon` command).
@@ -33,4 +32,5 @@ Villages are buildings and as such they are stored as schematic. More informatio
 
 # Anti-grief
 Players without permission cannot interact with other players' villages in any way. Consequently, they cannot destroy item frames, open chests, fill buckets, remove or place blocks, shoot arrows to activate buttons, etc. <br>
-Additionally, to prevent griefing, pistons that interact with blocks are disabled in the world of villages. It is still possible to use them, as long as they do not move any blocks.
+Additionally, to prevent griefing, pistons that interact with blocks are disabled in the world of villages. It is still possible to use them, as long as they do not move any blocks. <br>
+PvP in the world is enabled (necessary to fight troops) but players cannot fight each other.
