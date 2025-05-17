@@ -4,12 +4,12 @@ Plugin information.
 ***
 
 ### `/com help [page]`
-List of the commands.
+List of commands.
 
 ***
 
 ### `/clan join <clan name>`
-Join in specified clan.
+Join in the specified clan.
 
 ***
 
@@ -24,7 +24,7 @@ Leave your clan.
 ***
 
 ### `/island` or `/is`
-Create and go to island.
+Create and go to your island.
 
 ***
 
@@ -34,12 +34,12 @@ Set spawn of your island.
 ***
 
 ### `/add <amount> <currency> [player]`
-Add gems, gold or elixir to player.
+Add gems, gold or elixir to the player.
 
 ***
 
 ### `/take <amount> <currency> [player]`
-Remove gems, gold or elixir from player.
+Remove gems, gold or elixir from the player.
 
 ***
 
