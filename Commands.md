@@ -1,4 +1,4 @@
-### `/com`
+### `/com` or `/coc`
 Plugin information.
 
 ***
